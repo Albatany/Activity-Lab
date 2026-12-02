@@ -22,14 +22,14 @@ const STEMS = Object.freeze({
   r: ['statistical_report', 'exploratory_analysis', 'data_cleaning', 'projects'],
   cpp: ['engine_core', 'debugging', 'algorithm_study', 'projects']
 });
-const GENERIC = ['demo', 'debugging', 'projects', 'things', 'experiment', 'sandbox', 'workflow', 'prototype', 'module', 'utils', 'research', 'notes'];
+const GENERIC = ['demo', 'debugging', 'projects', 'things', 'experiment', 'workflow', 'prototype', 'module', 'utils', 'research', 'notes'];
 function stemFor(language, chooser = crypto.randomInt) {
   const pool = STEMS[language.id] || GENERIC;
   return pool[chooser(pool.length)];
 }
 function buildFileName(language, reserved, chooser = crypto.randomInt) {
   if (!language?.ext || !/^\.[a-z0-9._+-]{1,25}$/i.test(language.ext)) {
-    throw new Error('Invalid synthetic scratch file extension.');
+    throw new Error('Invalid sample file extension.');
   }
   for (let attempt = 0; attempt < 20; attempt++) {
     const stem = stemFor(language, chooser);
@@ -40,14 +40,6 @@ function buildFileName(language, reserved, chooser = crypto.randomInt) {
       return fileName;
     }
   }
-  throw new Error('Could not reserve a unique scratch file name');
+  throw new Error('Could not reserve a unique sample filename');
 }
-function validateProjectName(name) {
-  const value = (name || '').trim();
-  if (!value) return null;
-  if (value.length > 64 || !/^[\p{L}\p{N}][\p{L}\p{N} _().+]{0,63}$/u.test(value)) {
-    return 'Use up to 64 characters. Start with a letter or number. Spaces, underscores, periods, plus signs and parentheses are allowed.';
-  }
-  return null;
-}
-module.exports = { STEMS, GENERIC, buildFileName, validateProjectName };
+module.exports = { buildFileName };

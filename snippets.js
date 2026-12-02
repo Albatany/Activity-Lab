@@ -69,7 +69,7 @@ const forms = {
   yaml: ['{snake}: [{a}, {b}]', '{snake}:\n  limit: {a}\n  enabled: true'],
   toml: ['{snake} = [{a}, {b}]', '{snake} = { limit = {a}, enabled = true }'],
   ini: ['{snake} = {a}', '{snake} = "{words}"'],
-  markdown: ['## {title}\n', 'The {words} sample uses a limit of `{a}`.\n'],
+  markdown: ['A sample for `{snake}` uses a limit of `{a}`.', '## {title}\n', 'The {words} sample uses a limit of `{a}`.\n'],
   xml: ['  <sample id="{kebab}" limit="{a}"/>', '  <range name="{snake}"><min>{b}</min><max>{a}</max></range>'],
   csv: ['{snake},{a}', '"{words} {n}",{b}'],
   lua: ['local {snake} = {{a}, {b}}', 'local function {snake}(value)\n  return math.min(value, {a})\nend'],
@@ -78,7 +78,7 @@ const forms = {
   abap: ['DATA {snake} TYPE i VALUE {a}.', 'CONSTANTS {snake} TYPE i VALUE {b}.'],
   ada: ['function {snake} (Value : Integer) return Integer is (Integer\'Min (Value, {a}));', '{snake} : constant Integer := {a} + {b};'],
   apex: ['public class {type} { public Integer limitValue = {a}; }', 'public enum {type} { Ready, Waiting }'],
-  asciidoc: ['== {title}\n', 'Set `{snake}` to {a} for this sample.\n'],
+  asciidoc: ['* {title} has a limit of {a}.', '== {title}\n', 'Set `{snake}` to {a} for this sample.\n'],
   asm: ['{snake}: mov eax, {a}', '{snake}: add ecx, {b}'],
   bat: ['set /a "{snake}={a}+{b}"', 'if {a} GTR {b} set "{snake}=ready"'],
   bibtex: ['@misc{{snake}, title = {{title}}, year = {2026}}', '@book{{snake}, title = {{title}}, author = {Sample Team}, publisher = {Test Press}, year = {2026}}'],
@@ -96,7 +96,7 @@ const forms = {
   pascal: ['const {type} = {a};', 'function {type}(Value: Integer): Integer;\nbegin\n  {type} := Value + {b};\nend;'],
   diff: ['--- /dev/null\n+++ b/{snake}\n@@ -0,0 +1 @@\n+limit = {a}', 'Binary files a/{snake} and b/{snake} differ', '--- a/{snake}\n+++ b/{snake}\n@@ -1 +1 @@\n-limit = {b}\n+limit = {a}', '--- a/{snake}\n+++ b/{snake}\n@@ -1 +1 @@\n-active = 0\n+active = 1'],
   elixir: ['defmodule {type} do\n  def limit(value), do: min(value, {a})\nend', '{snake} = Enum.sum([{a}, {b}])'],
-  elm: ['{camel} value =\n    min value {a}', '{camel} =\n    List.sum [ {a}, {b} ]'],
+  elm: ['{camel} = {a} + {b}', '{camel} value =\n    min value {a}', '{camel} =\n    List.sum [ {a}, {b} ]'],
   erlang: ['{snake}(Value) when Value > {a} -> {a};\n{snake}(Value) -> Value.', '{snake}() -> [{a}, {b}].'],
   fsharp: ['let {camel} value = min value {a}', 'type {type} = { Count: int; Active: bool }'],
   forth: [': {kebab} ( n -- n ) {a} min ;', '{b} constant {kebab}'],
@@ -122,7 +122,7 @@ const forms = {
   ocaml: ['let {snake} value = min value {a}', 'type {snake} = { count : int; active : bool }'],
   odin: ['{snake} :: proc(value: int) -> int { return min(value, {a}) }', '{type} :: struct { count: int, active: bool }'],
   perl: ['my @{snake} = ({a}, {b});', 'sub {snake} { my ($value) = @_; return $value < {a} ? $value : {a}; }'],
-  prisma: ['model {type} {\n  id Int @id\n  count Int @default({a})\n}', 'enum {type} {\n  READY\n  WAITING\n}'],
+  prisma: ['// {title} uses a limit of {a}.', 'model {type} {\n  id Int @id\n  count Int @default({a})\n}', 'enum {type} {\n  READY\n  WAITING\n}'],
   prolog: ['{snake}(Value, Result) :- Result is min(Value, {a}).', '{snake}([{a}, {b}]).'],
   proto3: ['message {type} { uint32 count = 1; bool active = 2; }', 'enum {type} { {upper}_UNSPECIFIED = 0; {upper}_READY = 1; }'],
   pug: ['section.{kebab}\n  h2 {title}', 'output(data-limit="{a}") {b}'],
@@ -133,7 +133,7 @@ const forms = {
   reason: ['let {camel} = value => min(value, {a});', 'type {camel} = {count: int, active: bool};'],
   regexp: ['^{kebab}_[0-9]+$', '^(?:{snake}|sample)_[a-z]{{b}}$'],
   rescript: ['let {camel} = value => Int.min(value, {a})', 'type {camel} = {count: int, active: bool}'],
-  restructuredtext: ['.. rubric:: {title}\n', 'Use ``{snake}`` for samples below {a}.\n'],
+  restructuredtext: ['* Use ``{snake}`` for values below {a}.', '.. rubric:: {title}\n', 'Use ``{snake}`` for samples below {a}.\n'],
   sas: ['%let {snake} = {a};', 'data {snake};\n  do value = 1 to {b}; output; end;\nrun;'],
   scala: ['object {type} { val limit = {a} }', 'case class {type}(count: Int = {b})'],
   scheme: ['(define ({kebab} value) (min value {a}))', '(define {kebab} (vector {a} {b}))'],
@@ -149,7 +149,7 @@ const forms = {
   tcl: ['set {snake} [list {a} {b}]', 'proc {snake} {value} { expr {min($value, {a})} }'],
   thrift: ['struct {type} { 1: i32 count, 2: bool active }', 'const i32 {upper} = {a}'],
   twig: ['{% set {snake} = [{a}, {b}] %}', '{% for value in 1..{b} %}<output>{{ value }}</output>{% endfor %}'],
-  v: ['fn {snake}(value int) int {\n\treturn if value > {a} { {a} } else { value }\n}', 'struct {type} {\n\tcount int\n}'],
+  v: ['const {snake} = {a}', 'fn {snake}(value int) int {\n\treturn if value > {a} { {a} } else { value }\n}', 'struct {type} {\n\tcount int\n}'],
   vb: ['Function {type}(ByVal value As Integer) As Integer\n    {type} = value + {a}\nEnd Function', 'Const {type} As Integer = {b}'],
   vhdl: ['package {snake} is constant limit_value : integer := {a}; end package;', 'entity {snake} is port (sample : in bit); end entity;'],
   vue: ['    <section class="{kebab}"><h2>{title}</h2></section>', '    <output :data-limit="{a}">{{ {a} + {b} }}</output>'],
@@ -158,14 +158,14 @@ const forms = {
   wgsl: ['fn {snake}(value: u32) -> u32 { return min(value, {a}u); }', 'const {upper}: u32 = {b}u;'],
   zig: ['const {snake}: u32 = {a};', 'fn {camel}(value: u32) u32 { return @min(value, {b}); }'],
   'Assembly (GNU/GAS)': ['{snake}: movl ${a}, %eax', '{snake}: addl ${b}, %ecx'],
-  'Ansible (YAML)': ['  - name: Count {words}\n    ansible.builtin.debug:\n      msg: "{a}"', '  - name: Set {words}\n    ansible.builtin.set_fact:\n      {snake}: {b}'],
+  'Ansible (YAML)': ['  - ansible.builtin.debug: {msg: "{words}"}', '  - name: Count {words}\n    ansible.builtin.debug:\n      msg: "{a}"', '  - name: Set {words}\n    ansible.builtin.set_fact:\n      {snake}: {b}'],
   'OpenAPI (YAML)': ['  /{kebab}: {get: {responses: {"200": {description: {title}}}}}', '  /{kebab}:\n    get:\n      responses:\n        "200":\n          description: {title}', '  /{kebab}:\n    head:\n      responses:\n        "204":\n          description: No content'],
   'Angular Template': ['<output [attr.data-limit]="{a}">{{ {a} + {b} }}</output>', '<section class="{kebab}"><h2>{title}</h2></section>'],
   'Git Config': ['  {camel} = {a}', '  {camel} = "{words}"'],
   'MongoDB Query (JS)': ['db.samples.find({ count: { $gt: {b} } }).limit({a});', 'db.samples.aggregate([{ $group: { _id: "$category", {camel}: { $sum: 1 } } }]);'],
-  'Vagrantfile (Ruby)': ['  config.vm.define "{kebab}" do |node|\n    node.vm.hostname = "{kebab}"\n  end', '  config.vm.define "{kebab}" do |node|\n    node.vm.box = "generic/debian12"\n  end'],
+  'Vagrantfile (Ruby)': ['  config.vm.define "{kebab}"', '  config.vm.define "{kebab}" do |node|\n    node.vm.hostname = "{kebab}"\n  end', '  config.vm.define "{kebab}" do |node|\n    node.vm.box = "generic/debian12"\n  end'],
   EJS: ['<output><%= {a} + {b} %></output>', '<% for (const value of [{a}, {b}]) { %><span><%= value %></span><% } %>'],
-  'PL/SQL': ['DECLARE {snake} NUMBER := {a}; BEGIN NULL; END;\n/', 'BEGIN IF {a} > {b} THEN NULL; END IF; END;\n/'],
+  'PL/SQL': ['-- {title} has a limit of {a}.', 'DECLARE {snake} NUMBER := {a}; BEGIN NULL; END;\n/', 'BEGIN IF {a} > {b} THEN NULL; END IF; END;\n/'],
   Whitespace: ['  {bits}\n \n\n', '  {bits}\n  {bits}\n\t    \n\n']
 };
 
@@ -197,10 +197,9 @@ function recordFor(language, sequence, maxLines = Infinity) {
     plus: '+'.repeat(b), bits: ' ' + a.toString(2).replace(/0/g, ' ').replace(/1/g, '\t')
   };
   const key = Object.hasOwn(forms, language.label) ? language.label : aliases[language.id] || language.id;
-  // Custom file types can use a grammar outside the bundled catalog.
   const variants = Object.hasOwn(forms, key) ? forms[key] : ['# {title} sample {n} ({a})'];
   const fitting = variants.filter(form => recordSize(language, form + '\n') <= maxLines);
-  if (!fitting.length) return '\n';
+  if (!fitting.length) throw new Error(`No sample fits the line budget for ${language.label}.`);
   const pattern = pick(fitting);
   const expanded = pattern.replace(/\{(snake|camel|type|upper|kebab|title|words|n|a|b|plus|bits)\}/g, (_, key) => String(fields[key]));
   return language.label === 'Whitespace' ? expanded : expanded + '\n';

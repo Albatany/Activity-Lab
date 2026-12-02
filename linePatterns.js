@@ -1,6 +1,5 @@
 'use strict';
 
-// Metrics are LOCAL synthetic operations, not WakaTime server statistics.
 const PATTERNS = Object.freeze({
   balanced: Object.freeze({ id: 'balanced', label: 'Balanced (1:1)', description: 'Add four lines and remove up to four earlier lines', additions: 4, deletions: 4 }),
   more: Object.freeze({ id: 'more', label: 'Steady growth (4:1)', description: 'Add four lines and remove one earlier line when available', additions: 4, deletions: 1 }),

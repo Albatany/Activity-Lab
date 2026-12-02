@@ -8,6 +8,10 @@ import subprocess
 import tarfile
 from tempfile import TemporaryDirectory
 import unittest
+import shutil
+import sys
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile
 from unittest.mock import patch
 
 root = Path(__file__).resolve().parents[1]
@@ -17,6 +21,25 @@ spec.loader.exec_module(publication)
 
 
 class ReleaseTests(unittest.TestCase):
+    def test_reproducible_vsix_and_contents(self):
+        pkg = json.loads((root / "package.json").read_text())
+        artifact = root / "release" / f"{pkg['name']}-{pkg['version']}.vsix"
+        before = artifact.read_bytes()
+        subprocess.run([sys.executable, str(root / "scripts/build.py")], check=True)
+        self.assertEqual(artifact.read_bytes(), before)
+        with ZipFile(artifact) as archive:
+            names = set(archive.namelist())
+            manifest = ET.fromstring(archive.read("extension.vsixmanifest"))
+            for asset in manifest.findall(".//{*}Asset"):
+                self.assertIn(asset.attrib["Path"], names)
+            self.assertIn("extension/" + pkg["main"].lstrip("./"), names)
+            self.assertIn("extension/" + pkg["icon"], names)
+            for name in names:
+                if name.startswith("extension/"):
+                    relative = name[len("extension/"):]
+                    source = root / ("docs/EXTENSION.md" if relative == "README.md" else relative)
+                    self.assertEqual(archive.read(name), source.read_bytes())
+
     def test_failed_tag_must_be_older(self):
         check = publication.requested_cleanup
         self.assertEqual(check("4.1.1", ""), "")
@@ -30,7 +53,7 @@ class ReleaseTests(unittest.TestCase):
         with TemporaryDirectory() as tmp:
             stage = Path(tmp)
             name, asset = publication.stage_package(stage, "Example/Activity-Lab", pkg)
-            result = subprocess.check_output(["npm", "pack", "--offline", "--ignore-scripts", "--json"], cwd=stage)
+            result = subprocess.check_output([shutil.which("npm.cmd" if os.name == "nt" else "npm"), "pack", "--offline", "--ignore-scripts", "--json"], cwd=stage)
             with tarfile.open(stage / json.loads(result)[0]["filename"]) as tar:
                 self.assertEqual(tar.extractfile("package/" + asset).read(), (root / "release" / asset).read_bytes())
                 metadata = json.load(tar.extractfile("package/package.json"))

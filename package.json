@@ -1,8 +1,8 @@
 {
   "name": "activity-lab-synthetic",
   "displayName": "Activity Lab",
-  "description": "Simulate edits in isolated VS Code files using one language, a saved selection or a professional mode. Apply each edit at once or watch the code appear one character at a time.",
-  "version": "4.1.1",
+  "description": "Run local typing demonstrations in the VS Code editor. Rotate through languages, replay a write-and-clear cycle, or keep generated samples in a file.",
+  "version": "5.2.0",
   "publisher": "localdev",
   "license": "MIT",
   "private": true,
@@ -21,6 +21,7 @@
   ],
   "main": "./extension.js",
   "activationEvents": [
+    "onStartupFinished",
     "onCommand:activityLab.start",
     "onCommand:activityLab.stop",
     "onCommand:activityLab.status"
@@ -42,12 +43,20 @@
     ]
   },
   "scripts": {
-    "check": "node --check extension.js",
-    "test": "node tests/smoke-test.js && node tests/patterns-test.js && node tests/modes-and-naming-test.js && node tests/mock-vscode-integration.js",
+    "check": "node scripts/check.js syntax",
+    "test": "node scripts/check.js test",
     "build": "python scripts/build.py"
   },
   "author": {
     "name": "Albatany"
   },
-  "icon": "media/activity-lab.png"
+  "icon": "media/activity-lab.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Albatany/Activity-Lab.git"
+  },
+  "homepage": "https://github.com/Albatany/Activity-Lab",
+  "bugs": {
+    "url": "https://github.com/Albatany/Activity-Lab/issues"
+  }
 }

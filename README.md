@@ -1,77 +1,69 @@
-<img src="media/activity-lab.png" width="80" height="80" alt="Activity Lab logo">
+<img src="media/activity-lab.png" width="72" height="72" alt="Activity Lab flask with a terminal prompt">
 
 # Activity Lab
 
-Activity Lab simulates editing in Visual Studio Code. Each session opens its own scratch files, writes samples in the selected languages and saves a local report when it ends.
+Run a local editing session in Visual Studio Code. Activity Lab opens a file for each language you choose, writes examples into the visible editor, and saves each completed step. It runs in the window you already have open.
 
-## Install
+## Try it
 
-In VS Code 1.85 or later, open **Extensions**, choose **Install from VSIX** from the menu and select `activity-lab-synthetic-4.1.1.vsix`. The installer is in the release kit. VS Code includes the runtime the extension needs.
+1. In desktop VS Code 1.85 or later, open **Extensions**. From the **…** menu, choose **Install from VSIX** and select `activity-lab-synthetic-5.2.0.vsix`.
+2. Click **Activity Lab** in the status bar or run **Activity Lab: Start Session** from the Command Palette.
+3. Choose **Pick Languages**, select **Python**, and press Enter. Choose **Use Once**, then **Automatic Deleted**.
+4. Choose a duration and edit interval. The final picker shows the full path of each available destination. Selecting one starts the session.
+5. Watch the Python tab. The first visit writes a sample, the second clears it, and the third writes a new one. Click the status bar item again to stop.
 
-## Start a session
+The installer is included in the source bundle under `release/`. Published installers are available from [GitHub Releases](https://github.com/Albatany/Activity-Lab/releases).
 
-Run **Activity Lab: Start Session** from the Command Palette. Choose a language source, enter an optional project name and select the duration, edit pattern, interval and typing style. Review the settings and choose **Start session**. 
+## What stays in the file?
 
-(CAUCTION! if you use the typing animaiton or something like character by character (not instant) you may get flagged in one of THOSE provider can getting like "public profile stats made private because tailing log file(s)" so becareful with that option, but the rest of it it's fine.
-
-| Language source | What it does |
+| Behavior | On the next visit to the same file |
 | --- | --- |
-| Single language | Keeps one of the 141 built-in language and file profiles open. |
-| Choose multiple language | Lets you select any number of built-in profiles. Each profile gets one turn per shuffled round. |
-| Saved Language | Opens a named selection from your VS Code profile. Choose a preset, then **Use preset** or **Delete preset**. |
-| Professional Modes | Groups 44 roles by field. Each row has a role icon and lists the profiles in rotation order. |
-| WakaTime language catalog | Looks up a public catalog entry online. For an unfamiliar format, choose the extension and editor grammar. |
-| Custom language | Uses a file extension and an installed editor grammar of your choice. |
+| **Automatic Deleted** | Alternates between writing a sample and clearing it. The file keeps its header and any structure the format requires. Text appears in short bursts. JSON updates in one edit. |
+| **Typed** | Applies the selected ratio to earlier samples and new code. **Instant** applies the batch in one edit. **Animated Writing** shows the new text one character at a time. |
 
-After selecting two or more profiles, choose **Use once** to continue or **Save preset** to name the selection. Saved presets remain available after you restart VS Code. A single selection goes straight to session setup.
+![Two visits to Python files. Automatic Deleted returns to the header on the second visit. Typed at 4:1 retains seven generated lines.](media/sample-output.png)
 
-## Editing
+For **Typed**, each file starts with an addition. Its later visits follow the ratio you select.
 
-**Instant** applies a batch in one edit and is the default. **Character by character** types the new text with small variations in timing. Both styles use the same samples and counters. A session takes one editing step at a time.
+| Pattern | Added per visit | Removed per visit when available |
+| --- | ---: | ---: |
+| Balanced (1:1) | 4 | 4 |
+| Steady growth (4:1) | 4 | 1 |
+| Fast growth (8:1) | 8 | 1 |
 
-| Edit pattern | Added per step | Removed from the current file |
-| --- | ---: | --- |
-| Balanced (1:1) | 4 | Up to 4 earlier lines |
-| Steady growth (4:1) | 4 | 1 earlier line when available |
-| Fast growth (8:1) | 8 | 1 earlier line when available |
+These counts refer to generated lines. JSON counts entries, and Whitespace counts instruction samples. Stop during animated typing and the file returns to its last completed step. If you edit the sample yourself, Activity Lab keeps your change and stops when it detects it.
 
-A line counts once even when typed in several keystrokes. JSON profiles count entries, and Whitespace counts instruction samples. These units keep structured samples intact. Each profile gets its own file, so its first step only adds content.
+## Languages and modes
 
-Choose an interval of 15, 30, 60 or 120 seconds. Timed sessions run for up to eight hours. **Until stopped** keeps the session open until you stop it, close the extension host or reach a file limit. Short sessions can end partway through a language rotation.
+**Pick Languages** includes 141 built-in language and file profiles. Select one or several. With multiple selections, each profile gets a turn before the next round starts.
 
-## Files and reports
-
-Run **Activity Lab: Show Status** for the current language and session folder. Click **Activity Lab** in the status bar or run **Activity Lab: Stop Session** to finish.
-
-| Location | Contents |
+| Choice | When to use it |
 | --- | --- |
-| `~/.vscode-activity-lab/` on Linux or `%USERPROFILE%\.vscode-activity-lab\` on Windows | A separate directory for each session. |
-| `.wakatime-project` | The project name you entered. The default is `Activity Lab`. |
-| `ABOUT_THIS_SESSION.txt` | A note identifying the files as generated examples. |
-| `session-report.json` | Selected profiles, filenames, local change counts, typing style and elapsed time. |
+| **Use Once** | Keep the selection handy while this window stays open. On the next Start, choose **Use Last Selection**, or reopen **Pick Languages** to edit the preselected list. |
+| **Save Preset** | Name a selection you want after closing or reloading VS Code. Reopen it from **Saved Presets**. Named selections from v4.1.1 use the same storage format. |
+| **Professional Modes** | Pick one of 44 roles. Search by role or language. Each mode lists its languages in rotation order. |
 
-Sessions stop if Activity Lab detects a manual edit, if a file exceeds 2 MB or if session files exceed 10 MB. Remove old session folders yourself when you have finished with their reports.
+## Files, timing and status
 
-Only the online catalog makes a network request. Activity Lab does not request tracker credentials or send heartbeats. The report describes generated edits. External services decide which editor events they record. [Project labels and tracker statistics](docs/PROJECTS_AND_STATISTICS.md)
+The last picker offers **Current Workspace** and **.vscode-activity-lab** in your home directory. If you have several local workspace folders, select the one you want. With an empty window or a virtual workspace, the home directory is available. Activity Lab creates each sample directly in the chosen folder using a new filename.
 
-## Develop
+The first edit starts immediately. Choose a 15, 30, 60 or 120 second interval for later edits. A timed session accepts 1–480 minutes. **Until stopped** keeps going until you stop, close the extension host, or reach a file limit. Files are limited to 2 MB each and 10 MB per session. If a long animation is still running at the next interval, the next step waits for a later tick.
 
-Run the following commands from the source directory. Tests use Node.js 18 or later. Packaging uses Python 3.8 or later, available as `python`, or run `python3 scripts/build.py` directly.
+While a session runs, the status bar shows the current language. Hover for the edit counts, elapsed time at the last update, and output path. **Activity Lab: Show Status** gives a fresh reading. When you stop, **Open Report** opens the local JSON report. It lists the filenames, settings and counts for completed steps. You can keep or remove the samples afterward.
+
+## Work on the extension
+
+Use Node.js 18 or later and Python 3.8 or later. The extension and the local test suite use the standard libraries.
 
 ```sh
 npm run check
 npm test
-npm run build
+python scripts/build.py
+python -B tests/release_test.py
 ```
 
-The build writes the current installer to `release/`. The project uses JavaScript directly and has no third-party runtime dependencies.
+Use `python3` if that is the name of your Python executable. The build writes the VSIX to `release/`. Press **F5** in the source folder to try it in an Extension Development Host.
 
-[Getting started](docs/GETTING_STARTED.md)
+On push or pull request, **Verify Activity Lab** runs the offline tests on Windows and Linux. A separate Linux job launches desktop VS Code, exercises real editor documents, and captures the Start picker. A successful run provides the image under the artifact **activity-lab-vscode-screenshot**. To publish the installer and GitHub package, use the **Publish Activity Lab** workflow. [Release guide](docs/RELEASING.md)
 
-[Troubleshooting](docs/TROUBLESHOOTING.md)
-
-[Publishing releases and packages](docs/GITHUB_RELEASE_GUIDE.md)
-
-[Changelog](CHANGELOG.md)
-
-[Contributing](CONTRIBUTING.md)
+Copyright 2026 Albatany. [MIT license](LICENSE)

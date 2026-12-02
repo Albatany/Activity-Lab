@@ -1,14 +1,10 @@
-# Activity Lab changelog
+# Changelog
 
-| Version | Changes |
-| --- | --- |
-| 4.1.1 | Added the Activity Lab icon, native icons for mode selection and category headings for professional roles. Added a GitHub release and package workflow. |
-| 4.1.0 | Added manual language selection, shuffled rounds, named presets and character typing. Added 12 professional modes and samples specific to each built-in profile. Translated the interface and guides into English. |
-| 4.0.0 (October 17, 2026) | Added 32 professional modes, project labels, randomized filenames and file details in session reports. Added an Indonesian interface, contributor guides and a verification workflow. |
-| 3.0.0 | Added the 1:1, 4:1 and 8:1 edit patterns, local change counters, session reports and file safeguards. |
-| 2.0.0 | Expanded the catalog to 141 profiles. Added online lookup, custom file types, full stack rotation, timed sessions up to eight hours and sessions that stop manually. |
-| 1.0.0 | Introduced isolated scratch files, 12 language choices, Start, Stop and Status commands, configurable intervals, sessions from 5 to 120 minutes and project markers. |
+## 5.2.0
 
-The extension ID is `localdev.activity-lab-synthetic`. Installing a newer VSIX updates the existing extension. Reports and scratch files from earlier sessions keep their original contents.
-
-[Current release notes](docs/releases/v4.1.1.md)
+- Restored the alternating write-and-clear cycle from v2.0 as **Automatic Deleted**. **Typed** retains the three edit ratios and both writing styles from v4.1.1.
+- Moved all language selection to the 141 bundled profiles. All 44 professional modes are available offline.
+- Added **Use Last Selection** for restarting with the same languages in one window. Named presets still work after a restart.
+- Replaced the project-name prompt with a destination picker. The session writes directly to a selected workspace root or the Activity Lab home folder.
+- Updated the icon, status bar and installed extension guide. Each session saves a uniquely named report beside its samples.
+- Added regression coverage for cancellation, manual edits, Windows line endings and preservation of existing files.

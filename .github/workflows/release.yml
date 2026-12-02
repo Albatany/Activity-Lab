@@ -29,6 +29,9 @@ jobs:
           node-version: '22'
           registry-url: https://npm.pkg.github.com
           scope: ${{ github.repository_owner }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Test and build
         run: |
           npm run check

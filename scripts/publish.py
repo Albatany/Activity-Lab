@@ -145,7 +145,7 @@ def main():
     repo = os.environ["GITHUB_REPOSITORY"]
     sha = os.environ["GITHUB_SHA"]
     tag = "v" + version
-    notes = ROOT / "docs" / "releases" / (tag + ".md")
+    notes = ROOT / "CHANGELOG.md"
     if command("git", "rev-parse", "HEAD", cwd=ROOT) != sha or not notes.is_file():
         raise ValueError("Check out the workflow commit and add the matching release notes.")
     base = f"repos/{repo}"

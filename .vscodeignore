@@ -1,8 +1,12 @@
 tests/**
 scripts/**
 .github/**
+.vscode/**
+.vscode-test/**
+release/**
+node_modules/**
+*.zip
+*.vsix
+.gitattributes
 .gitignore
 .vscodeignore
-release/**
-media/activity-lab-master.png
-.gitattributes

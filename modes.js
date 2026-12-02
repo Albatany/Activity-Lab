@@ -1,7 +1,6 @@
 'use strict';
 
-// A profession mode is a thematic rotation of scratch file formats.
-// It is not a credential, skill certification, or real work history.
+// Each mode cycles through its profiles in the order shown in the picker.
 const MODES = Object.freeze([
   { title: 'Full Stack Developer', icon: 'layers', category: 'Application development', summary: 'Build a web interface and the services that support it.', languages: ['HTML','CSS','JavaScript (React JSX)','TypeScript (React TSX)','Python','SQL','Dockerfile','YAML','Markdown'] },
   { title: 'Frontend Engineer', icon: 'browser', category: 'Application development', summary: 'Build accessible interfaces with reusable components.', languages: ['HTML','CSS','SCSS','TypeScript','TypeScript (React TSX)','Vue','Svelte','JSON','Markdown'] },
