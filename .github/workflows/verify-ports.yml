@@ -1,0 +1,150 @@
+name: Verify Activity Lab ports
+on: [push, pull_request, workflow_dispatch]
+defaults:
+  run:
+    working-directory: ports
+permissions:
+  contents: read
+
+jobs:
+  intellij:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - name: Test the native engine and sessions
+        run: python3 intellij/tests/run.py
+      - name: Download IntelliJ IDEA 2026.2.3
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --fail --location --retry 3 -O https://download.jetbrains.com/idea/idea-2026.2.3.tar.gz
+          curl --fail --location --retry 3 -O https://download.jetbrains.com/idea/idea-2026.2.3.tar.gz.sha256
+          sha256sum --check idea-2026.2.3.tar.gz.sha256
+          mkdir idea-sdk
+          tar -xzf idea-2026.2.3.tar.gz -C idea-sdk --strip-components=1
+          rm idea-2026.2.3.tar.gz
+      - name: Compile against IU-262.10968.63
+        run: python3 intellij/build.py --ide "$RUNNER_TEMP/idea-sdk" --output "$RUNNER_TEMP/rebuilt/activity-lab-intellij-5.2.0.zip"
+      - name: Download JetBrains Plugin Verifier
+        working-directory: ${{ runner.temp }}
+        run: |
+          base=https://packages.jetbrains.team/maven/p/intellij-plugin-verifier/intellij-plugin-verifier/org/jetbrains/intellij/plugins/verifier-cli/1.410
+          curl --fail --location --retry 3 "$base/verifier-cli-1.410-all.jar" -o verifier.jar
+      - name: Verify the rebuilt plugin and the supplied installer
+        run: |
+          set -euo pipefail
+          verify() {
+            local zip="$1" reports="$RUNNER_TEMP/verifier-reports/$2"
+            java -Xmx3g -jar "$RUNNER_TEMP/verifier.jar" check-plugin "$zip" "$RUNNER_TEMP/idea-sdk" -verification-reports-dir "$reports"
+            python3 - "$reports" <<'PY'
+          import sys
+          from pathlib import Path
+          reports = Path(sys.argv[1])
+          verdicts = list(reports.rglob("verification-verdict.txt"))
+          if len(verdicts) != 1:
+              sys.exit("Expected one verifier result.")
+          result = verdicts[0].parent
+          verdict = verdicts[0].read_text().strip()
+          print(verdict)
+          if "missing mandatory dependenc" in verdict.lower() or "is incompatible" in verdict.lower():
+              sys.exit("The distributed plugin has an unsatisfied platform requirement.")
+          problems = [p.name for p in result.iterdir() if p.name in {
+              "compatibility-problems.txt", "invalid-plugin.txt", "missing-dependencies.txt"
+          } and p.stat().st_size]
+          if problems or not (result / "dependencies.txt").is_file():
+              sys.exit("Verification failed: " + ", ".join(problems or ["incomplete verification"]))
+          PY
+          }
+          verify "$RUNNER_TEMP/rebuilt/activity-lab-intellij-5.2.0.zip" rebuilt
+          if [[ -f dist/activity-lab-intellij-5.2.0.zip ]]; then
+            verify "$PWD/dist/activity-lab-intellij-5.2.0.zip" distributed
+          fi
+      - name: Retain the SDK-built installer
+        uses: actions/upload-artifact@v4
+        with:
+          name: activity-lab-intellij-2026.2.3-sdk-build
+          path: ${{ runner.temp }}/rebuilt/activity-lab-intellij-5.2.0.zip
+          if-no-files-found: error
+      - name: Retain the compatibility reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: idea-262.10968.63-verification
+          path: ${{ runner.temp }}/verifier-reports
+          if-no-files-found: ignore
+
+  arduino:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test and package the Arduino extension
+        working-directory: ports/arduino
+        run: |
+          npm run check
+          npm test
+          python3 scripts/build.py
+          python3 tests/package_test.py
+      - name: Install the plugin in Arduino IDE 2.3.11
+        run: |
+          set -eu
+          curl --fail --location --retry 3 https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Linux_64bit.zip -o "$RUNNER_TEMP/arduino-ide.zip"
+          echo "1e009f3c720092e6fae4e71809e0b755058e8c5d59eac7548b288d4f42b5e9b1  $RUNNER_TEMP/arduino-ide.zip" | sha256sum --check
+          unzip -q "$RUNNER_TEMP/arduino-ide.zip" -d "$RUNNER_TEMP/arduino-host"
+          mkdir -p "$HOME/.arduinoIDE/plugins" "$RUNNER_TEMP/ActivityLabSmoke"
+          installer=dist/activity-lab-arduino-5.2.0.vsix
+          if [[ ! -f "$installer" ]]; then installer=arduino/release/activity-lab-arduino-5.2.0.vsix; fi
+          cp "$installer" "$HOME/.arduinoIDE/plugins/"
+          echo 'void setup() {} void loop() {}' > "$RUNNER_TEMP/ActivityLabSmoke/ActivityLabSmoke.ino"
+          npm install --prefix "$RUNNER_TEMP/ui-driver" --no-audit --no-fund playwright-core@1.55.0
+      - name: Open the extension menu in the actual editor
+        run: |
+          xvfb-run -a --server-args="-screen 0 1440x900x24" bash <<'SHELL'
+          set -eu
+          binary=$(find "$RUNNER_TEMP/arduino-host" -type f -name arduino-ide -print -quit)
+          test -x "$binary"
+          "$binary" --no-sandbox --remote-debugging-address=127.0.0.1 --remote-debugging-port=9222 "$RUNNER_TEMP/ActivityLabSmoke/ActivityLabSmoke.ino" >"$RUNNER_TEMP/arduino-host.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          NODE_PATH="$RUNNER_TEMP/ui-driver/node_modules" node <<'JS'
+          const { chromium } = require('playwright-core');
+          const { setTimeout: sleep } = require('node:timers/promises');
+          const path = require('node:path');
+          (async () => {
+            const timeout = Date.now() + 180000;
+            let browser;
+            while (Date.now() < timeout) {
+              if (!browser) {
+                try { browser = await chromium.connectOverCDP('http://127.0.0.1:9222', { timeout: 1000 }); }
+                catch { await sleep(1000); continue; }
+              }
+              for (const page of browser.contexts().flatMap(context => context.pages())) {
+                const status = page.getByText('Activity Lab', { exact: true }).first();
+                if (!await status.isVisible()) continue;
+                await status.click();
+                await page.getByText('Pick Languages', { exact: true }).first().waitFor({ state: 'visible' });
+                await page.screenshot({ path: path.join(process.env.RUNNER_TEMP, 'arduino-menu.png') });
+                await page.keyboard.press('Escape');
+                await browser.close();
+                return;
+              }
+              await sleep(500);
+            }
+            throw Error('Activity Lab did not appear in Arduino IDE within three minutes.');
+          })().catch(error => { console.error(error); process.exit(1); });
+          JS
+          SHELL
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arduino-2.3.11-host
+          path: |
+            ${{ runner.temp }}/arduino-host.log
+            ${{ runner.temp }}/arduino-menu.png

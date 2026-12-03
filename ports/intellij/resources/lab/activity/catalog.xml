@@ -1,0 +1,2930 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog>
+  <noun>batch</noun>
+  <noun>queue</noun>
+  <noun>sample</noun>
+  <noun>frame</noun>
+  <noun>window</noun>
+  <noun>packet</noun>
+  <noun>index</noun>
+  <noun>buffer</noun>
+  <measure>limit</measure>
+  <measure>size</measure>
+  <measure>offset</measure>
+  <measure>count</measure>
+  <measure>range</measure>
+  <measure>weight</measure>
+  <measure>depth</measure>
+  <measure>score</measure>
+  <profile label="ABAP" ext=".abap" category="Legacy &amp; enterprise" json="false">
+    <header>* Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>DATA {snake} TYPE i VALUE {a}.</form>
+    <form>CONSTANTS {snake} TYPE i VALUE {b}.</form>
+  </profile>
+  <profile label="Ada" ext=".adb" category="Legacy &amp; enterprise" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>function {snake} (Value : Integer) return Integer is (Integer'Min (Value, {a}));</form>
+    <form>{snake} : constant Integer := {a} + {b};</form>
+  </profile>
+  <profile label="Angular Template" ext=".html" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+</header>
+    <footer></footer>
+    <stem>app_layout</stem>
+    <stem>landing_page</stem>
+    <stem>ui_prototype</stem>
+    <stem>projects</stem>
+    <form>&lt;output [attr.data-limit]=&quot;{a}&quot;&gt;{{ {a} + {b} }}&lt;/output&gt;</form>
+    <form>&lt;section class=&quot;{kebab}&quot;&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;/section&gt;</form>
+  </profile>
+  <profile label="Ansible (YAML)" ext=".yml" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+- hosts: localhost
+  gather_facts: false
+  tasks:
+</header>
+    <footer></footer>
+    <stem>pipeline_config</stem>
+    <stem>environment_config</stem>
+    <stem>deployment_rules</stem>
+    <stem>projects</stem>
+    <form>  - ansible.builtin.debug: {msg: &quot;{words}&quot;}</form>
+    <form>  - name: Count {words}
+    ansible.builtin.debug:
+      msg: &quot;{a}&quot;</form>
+    <form>  - name: Set {words}
+    ansible.builtin.set_fact:
+      {snake}: {b}</form>
+  </profile>
+  <profile label="Apex" ext=".cls" category="Legacy &amp; enterprise" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>public class {type} { public Integer limitValue = {a}; }</form>
+    <form>public enum {type} { Ready, Waiting }</form>
+  </profile>
+  <profile label="AsciiDoc" ext=".adoc" category="Docs &amp; config" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>* {title} has a limit of {a}.</form>
+    <form>== {title}
+</form>
+    <form>Set `{snake}` to {a} for this sample.
+</form>
+  </profile>
+  <profile label="Assembly (GNU/GAS)" ext=".s" category="Systems &amp; low-level" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>memory_layout</stem>
+    <stem>register_notes</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <form>{snake}: movl ${a}, %eax</form>
+    <form>{snake}: addl ${b}, %ecx</form>
+  </profile>
+  <profile label="Assembly (x86/NASM)" ext=".asm" category="Systems &amp; low-level" json="false">
+    <header>; Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>memory_layout</stem>
+    <stem>register_notes</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <form>{snake}: mov eax, {a}</form>
+    <form>{snake}: add ecx, {b}</form>
+  </profile>
+  <profile label="Astro" ext=".astro" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>&lt;section id=&quot;{kebab}&quot;&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;/section&gt;</form>
+    <form>&lt;output data-limit=&quot;{a}&quot;&gt;{b}&lt;/output&gt;</form>
+  </profile>
+  <profile label="Bash" ext=".sh" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>deploy_script</stem>
+    <stem>log_analysis</stem>
+    <stem>bootstrap</stem>
+    <stem>server_check</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <form>{snake}=$(( {a} + {b} ))</form>
+    <form>{snake}() {
+  printf '%s\n' &quot;${1:-{a}}&quot;
+}</form>
+    <form>for {snake} in {a} {b}; do printf '%s\n' &quot;${snake}&quot;; done</form>
+  </profile>
+  <profile label="Batch / CMD" ext=".bat" category="Shell &amp; DevOps" json="false">
+    <header>REM Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>set /a &quot;{snake}={a}+{b}&quot;</form>
+    <form>if {a} GTR {b} set &quot;{snake}=ready&quot;</form>
+  </profile>
+  <profile label="BibTeX" ext=".bib" category="Docs &amp; config" json="false">
+    <header>% Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>@misc{{snake}, title = {{title}}, year = {2026}}</form>
+    <form>@book{{snake}, title = {{title}}, author = {Sample Team}, publisher = {Test Press}, year = {2026}}</form>
+  </profile>
+  <profile label="Brainfuck" ext=".bf" category="Esoteric" json="false">
+    <header>ActivityLabSimulation
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{plus}[&gt;++&lt;-]&gt;</form>
+    <form>&gt;{plus}[&lt;+&gt;-]&lt;</form>
+  </profile>
+  <profile label="C" ext=".c" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>static int {snake}(int n) {
+    return n &gt; {a} ? {a} : n;
+}</form>
+    <form>enum { {upper} = {b} };</form>
+    <form>struct {snake} { int offset; int values[{b}]; };</form>
+  </profile>
+  <profile label="C#" ext=".cs" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>class {type} { public int Limit =&gt; {a}; }</form>
+    <form>record {type}(int Count, bool Enabled);</form>
+  </profile>
+  <profile label="C++" ext=".cpp" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>engine_core</stem>
+    <stem>debugging</stem>
+    <stem>algorithm_study</stem>
+    <stem>projects</stem>
+    <form>struct {type} { int count = {a}; };</form>
+    <form>constexpr int {snake}(int value) { return value &lt; {b} ? 0 : value; }</form>
+  </profile>
+  <profile label="Clojure" ext=".clj" category="Functional &amp; scripting" json="false">
+    <header>; Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>(def {kebab} [{a} {b}])</form>
+    <form>(defn {kebab} [value] (min value {a}))</form>
+  </profile>
+  <profile label="CMake" ext=".cmake" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>set({upper} {a} {b})</form>
+    <form>math(EXPR {upper} &quot;{a} + {b}&quot;)</form>
+  </profile>
+  <profile label="COBOL" ext=".cbl" category="Legacy &amp; enterprise" json="false">
+    <header>      * Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>       01 {kebab} PIC 99 VALUE {a}.</form>
+    <form>       01 {kebab} PIC X({b}) VALUE SPACES.</form>
+  </profile>
+  <profile label="CoffeeScript" ext=".coffee" category="Web &amp; frontend" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{camel} = (value) -&gt; Math.min value, {a}</form>
+    <form>{camel} = (n * {b} for n in [1..{a}])</form>
+  </profile>
+  <profile label="Common Lisp" ext=".lisp" category="Functional &amp; scripting" json="false">
+    <header>; Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>(defun {kebab} (value) (min value {a}))</form>
+    <form>(defvar *{kebab}* (list {a} {b}))</form>
+  </profile>
+  <profile label="Containerfile" ext=".Containerfile" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+FROM scratch
+</header>
+    <footer></footer>
+    <stem>container_build</stem>
+    <stem>service_image</stem>
+    <stem>projects</stem>
+    <form>ARG {upper}={a}</form>
+    <form>LABEL sample.{kebab}=&quot;{words}&quot;</form>
+  </profile>
+  <profile label="Crystal" ext=".cr" category="Backend &amp; full-stack" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake} = [{a}, {b}].sum</form>
+    <form>def {snake}(value : Int32) : Int32
+  value.clamp(0, {a})
+end</form>
+  </profile>
+  <profile label="CSS" ext=".css" category="Web &amp; frontend" json="false">
+    <header>/* Activity Lab generated this sample for a local simulation. */
+</header>
+    <footer></footer>
+    <stem>layout_styles</stem>
+    <stem>design_system</stem>
+    <stem>component_theme</stem>
+    <stem>projects</stem>
+    <form>.{kebab} { padding: {b}px; }</form>
+    <form>.{kebab} {
+  display: grid;
+  gap: {b}px;
+}</form>
+  </profile>
+  <profile label="CSV" ext=".csv" category="Docs &amp; config" json="false">
+    <header>synthetic_test,value
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake},{a}</form>
+    <form>&quot;{words} {n}&quot;,{b}</form>
+  </profile>
+  <profile label="Cypher" ext=".cypher" category="Data &amp; database" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>UNWIND [{a}, {b}] AS value RETURN sum(value) AS {snake};</form>
+    <form>RETURN {{camel}: {a}, active: true} AS sample;</form>
+  </profile>
+  <profile label="D" ext=".d" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>enum {camel} = {a};</form>
+    <form>int {camel}(int value) { return value &lt; {a} ? value : {a}; }</form>
+  </profile>
+  <profile label="Dart" ext=".dart" category="Mobile &amp; apps" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>final {camel} = &lt;int&gt;[{a}, {b}];</form>
+    <form>class {type} {
+  final int limit = {a};
+}</form>
+  </profile>
+  <profile label="Delphi" ext=".dpr" category="Legacy &amp; enterprise" json="false">
+    <header>{ Activity Lab generated this sample for a local simulation. }
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>const {type} = {a};</form>
+    <form>function {type}(Value: Integer): Integer;
+begin
+  {type} := Value + {b};
+end;</form>
+  </profile>
+  <profile label="Diff" ext=".diff" category="Docs &amp; config" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>--- /dev/null
++++ b/{snake}
+@@ -0,0 +1 @@
++limit = {a}</form>
+    <form>Binary files a/{snake} and b/{snake} differ</form>
+    <form>--- a/{snake}
++++ b/{snake}
+@@ -1 +1 @@
+-limit = {b}
++limit = {a}</form>
+    <form>--- a/{snake}
++++ b/{snake}
+@@ -1 +1 @@
+-active = 0
++active = 1</form>
+  </profile>
+  <profile label="Dockerfile" ext=".Dockerfile" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+FROM scratch
+</header>
+    <footer></footer>
+    <stem>container_build</stem>
+    <stem>service_image</stem>
+    <stem>projects</stem>
+    <form>ARG {upper}={a}</form>
+    <form>LABEL sample.{kebab}=&quot;{words}&quot;</form>
+  </profile>
+  <profile label="EJS" ext=".ejs" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+</header>
+    <footer></footer>
+    <stem>app_layout</stem>
+    <stem>landing_page</stem>
+    <stem>ui_prototype</stem>
+    <stem>projects</stem>
+    <form>&lt;output&gt;&lt;%= {a} + {b} %&gt;&lt;/output&gt;</form>
+    <form>&lt;% for (const value of [{a}, {b}]) { %&gt;&lt;span&gt;&lt;%= value %&gt;&lt;/span&gt;&lt;% } %&gt;</form>
+  </profile>
+  <profile label="Elixir" ext=".ex" category="Backend &amp; full-stack" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>defmodule {type} do
+  def limit(value), do: min(value, {a})
+end</form>
+    <form>{snake} = Enum.sum([{a}, {b}])</form>
+  </profile>
+  <profile label="Elm" ext=".elm" category="Web &amp; frontend" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{camel} = {a} + {b}</form>
+    <form>{camel} value =
+    min value {a}</form>
+    <form>{camel} =
+    List.sum [ {a}, {b} ]</form>
+  </profile>
+  <profile label="Emacs Lisp" ext=".el" category="Functional &amp; scripting" json="false">
+    <header>; Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>(defun {kebab} (value) (min value {a}))</form>
+    <form>(defvar *{kebab}* (list {a} {b}))</form>
+  </profile>
+  <profile label="Erlang" ext=".erl" category="Functional &amp; scripting" json="false">
+    <header>% Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake}(Value) when Value &gt; {a} -&gt; {a};
+{snake}(Value) -&gt; Value.</form>
+    <form>{snake}() -&gt; [{a}, {b}].</form>
+  </profile>
+  <profile label="F#" ext=".fs" category="Functional &amp; scripting" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>let {camel} value = min value {a}</form>
+    <form>type {type} = { Count: int; Active: bool }</form>
+  </profile>
+  <profile label="Fish" ext=".fish" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>set -l {snake} {a} {b}</form>
+    <form>function {snake}
+    math &quot;$argv[1] + {a}&quot;
+end</form>
+  </profile>
+  <profile label="Flutter (Dart)" ext=".dart" category="Mobile &amp; apps" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>final {camel} = &lt;int&gt;[{a}, {b}];</form>
+    <form>class {type} {
+  final int limit = {a};
+}</form>
+  </profile>
+  <profile label="Forth" ext=".fs" category="Functional &amp; scripting" json="false">
+    <header>\ Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>: {kebab} ( n -- n ) {a} min ;</form>
+    <form>{b} constant {kebab}</form>
+  </profile>
+  <profile label="Fortran" ext=".f90" category="Science &amp; data" json="false">
+    <header>! Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>integer, parameter :: {snake} = {a}</form>
+    <form>integer, dimension(2) :: {snake} = [ {a}, {b} ]</form>
+  </profile>
+  <profile label="GDScript" ext=".gd" category="Gaming &amp; creative" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>var {snake}: int = {a}</form>
+    <form>func {snake}(value: int) -&gt; int:
+	return mini(value, {b})</form>
+  </profile>
+  <profile label="Git Config" ext=".gitconfig" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+[sample]
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>  {camel} = {a}</form>
+    <form>  {camel} = &quot;{words}&quot;</form>
+  </profile>
+  <profile label="GLSL" ext=".glsl" category="Gaming &amp; creative" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>float {camel}(float value) { return clamp(value, 0.0, {a}.0); }</form>
+    <form>const vec2 {camel} = vec2({a}.0, {b}.0);</form>
+  </profile>
+  <profile label="Go" ext=".go" category="Backend &amp; full-stack" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+package samples
+</header>
+    <footer></footer>
+    <stem>service_handler</stem>
+    <stem>internal_tools</stem>
+    <stem>data_collector</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <form>func {camel}(value int) int {
+	if value &lt; {b} { return 0 }
+	return value
+}</form>
+    <form>type {type} struct { Count int }</form>
+    <form>var {camel} = []int{{a}, {b}}</form>
+  </profile>
+  <profile label="GraphQL" ext=".graphql" category="Data &amp; database" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>type {type} { count: Int!, active: Boolean! }</form>
+    <form>enum {type} { READY WAITING }</form>
+  </profile>
+  <profile label="Groovy" ext=".groovy" category="Backend &amp; full-stack" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>def {camel} = [{a}, {b}].sum()</form>
+    <form>def {camel}(int value) { value &lt; {a} ? value : {a} }</form>
+  </profile>
+  <profile label="Handlebars" ext=".hbs" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>&lt;output&gt;{{ {camel} }}&lt;/output&gt;</form>
+    <form>{{#if {camel}}}&lt;span&gt;{title}&lt;/span&gt;{{/if}}</form>
+  </profile>
+  <profile label="Haskell" ext=".hs" category="Functional &amp; scripting" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{camel} value = min value {a}</form>
+    <form>{camel} = [n * {b} | n &lt;- [1..{a}]]</form>
+  </profile>
+  <profile label="HCL / Terraform" ext=".tf" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>locals { {snake} = {a} }</form>
+    <form>variable &quot;{snake}&quot; { default = [{a}, {b}] }</form>
+  </profile>
+  <profile label="HLSL" ext=".hlsl" category="Gaming &amp; creative" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>float {camel}(float value) { return min(value, {a}.0); }</form>
+    <form>static const float2 {camel} = float2({a}.0, {b}.0);</form>
+  </profile>
+  <profile label="HTML" ext=".html" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+</header>
+    <footer></footer>
+    <stem>app_layout</stem>
+    <stem>landing_page</stem>
+    <stem>ui_prototype</stem>
+    <stem>projects</stem>
+    <form>&lt;section id=&quot;{kebab}&quot;&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;/section&gt;</form>
+    <form>&lt;output data-limit=&quot;{a}&quot;&gt;{b}&lt;/output&gt;</form>
+  </profile>
+  <profile label="INI" ext=".ini" category="Docs &amp; config" json="false">
+    <header>; Activity Lab generated this sample for a local simulation.
+[sample]
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake} = {a}</form>
+    <form>{snake} = &quot;{words}&quot;</form>
+  </profile>
+  <profile label="Java" ext=".java" category="Backend &amp; full-stack" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>class {type} {
+    static int cap(int value) { return Math.min(value, {a}); }
+}</form>
+    <form>enum {type} { READY, WAITING }</form>
+    <form>record {type}(int count, boolean active) {}</form>
+  </profile>
+  <profile label="JavaScript" ext=".js" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>api_client</stem>
+    <stem>debugging</stem>
+    <stem>event_handler</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <form>const {camel} = [{a}, {b}].filter(value =&gt; value &gt; 0);</form>
+    <form>function {camel}(value) {
+  return Math.min(value, {a});
+}</form>
+    <form>class {type} {
+  limit = {a};
+}</form>
+  </profile>
+  <profile label="JavaScript (React JSX)" ext=".jsx" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>component_library</stem>
+    <stem>dashboard_view</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <form>function {type}() { return &lt;output&gt;{{a}}&lt;/output&gt;; }</form>
+    <form>const {camel} = &lt;section aria-label=&quot;{words}&quot;&gt;&lt;span&gt;{{b}}&lt;/span&gt;&lt;/section&gt;;</form>
+  </profile>
+  <profile label="Jinja" ext=".jinja" category="Web &amp; frontend" json="false">
+    <header>{# Activity Lab generated this sample for a local simulation. #}
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{% set {snake} = {a} %}</form>
+    <form>{% for value in [{a}, {b}] %}&lt;output&gt;{{ value }}&lt;/output&gt;{% endfor %}</form>
+  </profile>
+  <profile label="JSON" ext=".json" category="Docs &amp; config" json="true">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>app_settings</stem>
+    <stem>response_schema</stem>
+    <stem>debugging</stem>
+    <stem>project_config</stem>
+  </profile>
+  <profile label="JSON with Comments" ext=".jsonc" category="Docs &amp; config" json="true">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+  </profile>
+  <profile label="JSON5" ext=".json5" category="Docs &amp; config" json="true">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+  </profile>
+  <profile label="Julia" ext=".jl" category="Science &amp; data" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake}(value) = min(value, {a})</form>
+    <form>{snake} = [n * {b} for n in 1:{a}]</form>
+  </profile>
+  <profile label="Kotlin" ext=".kt" category="Mobile &amp; apps" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>fun {camel}(value: Int) = value.coerceAtMost({a})</form>
+    <form>data class {type}(val count: Int = {a})</form>
+  </profile>
+  <profile label="LaTeX" ext=".tex" category="Docs &amp; config" json="false">
+    <header>% Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>\section{{title}}</form>
+    <form>The {words} sample contains ${a} + {b}$ entries.</form>
+  </profile>
+  <profile label="Less" ext=".less" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>.{kebab} { padding: {b}px; }</form>
+    <form>.{kebab} {
+  display: grid;
+  gap: {b}px;
+}</form>
+  </profile>
+  <profile label="Liquid" ext=".liquid" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{% assign {snake} = {a} %}</form>
+    <form>{% for value in (1..{b}) %}&lt;span&gt;{{ value }}&lt;/span&gt;{% endfor %}</form>
+  </profile>
+  <profile label="Lua" ext=".lua" category="Functional &amp; scripting" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>local {snake} = {{a}, {b}}</form>
+    <form>local function {snake}(value)
+  return math.min(value, {a})
+end</form>
+  </profile>
+  <profile label="Luau" ext=".luau" category="Gaming &amp; creative" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>local {snake} = {{a}, {b}}</form>
+    <form>local function {snake}(value)
+  return math.min(value, {a})
+end</form>
+  </profile>
+  <profile label="Makefile" ext=".mk" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{upper} := {a}</form>
+    <form>{kebab}:
+	@echo &quot;{words}&quot;</form>
+  </profile>
+  <profile label="Markdown" ext=".md" category="Docs &amp; config" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+# Activity Lab Synthetic Notes
+</header>
+    <footer></footer>
+    <stem>architecture_notes</stem>
+    <stem>project_notes</stem>
+    <stem>research_log</stem>
+    <stem>things</stem>
+    <stem>projects</stem>
+    <form>A sample for `{snake}` uses a limit of `{a}`.</form>
+    <form>## {title}
+</form>
+    <form>The {words} sample uses a limit of `{a}`.
+</form>
+  </profile>
+  <profile label="MATLAB" ext=".m" category="Science &amp; data" json="false">
+    <header>% Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake} = sum([{a}, {b}]);</form>
+    <form>{snake} = @(value) min(value, {a});</form>
+  </profile>
+  <profile label="MDX" ext=".mdx" category="Docs &amp; config" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+# Activity Lab Synthetic Notes
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>A sample for `{snake}` uses a limit of `{a}`.</form>
+    <form>## {title}
+</form>
+    <form>The {words} sample uses a limit of `{a}`.
+</form>
+  </profile>
+  <profile label="MongoDB Query (JS)" ext=".js" category="Data &amp; database" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>api_client</stem>
+    <stem>debugging</stem>
+    <stem>event_handler</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <form>db.samples.find({ count: { $gt: {b} } }).limit({a});</form>
+    <form>db.samples.aggregate([{ $group: { _id: &quot;$category&quot;, {camel}: { $sum: 1 } } }]);</form>
+  </profile>
+  <profile label="Move" ext=".move" category="Blockchain &amp; web3" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>module 0x1::{snake} { public fun limit(): u64 { {a} } }</form>
+    <form>module 0x1::{snake} { const CAP: u64 = {b}; }</form>
+  </profile>
+  <profile label="MySQL (SQL)" ext=".mysql" category="Data &amp; database" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>database_schema</stem>
+    <stem>query_report</stem>
+    <stem>customer_metrics</stem>
+    <stem>warehouse_models</stem>
+    <stem>data_audit</stem>
+    <stem>projects</stem>
+    <form>SELECT {a} AS {snake};</form>
+    <form>SELECT CASE WHEN {b} &lt; {a} THEN {b} ELSE {a} END AS {snake};</form>
+    <form>SELECT SUM(amount) AS {snake} FROM (SELECT {a} AS amount UNION ALL SELECT {b}) samples;</form>
+  </profile>
+  <profile label="Nim" ext=".nim" category="Systems &amp; low-level" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>proc {camel}(value: int): int = min(value, {a})</form>
+    <form>let {camel} = @[{a}, {b}]</form>
+  </profile>
+  <profile label="Nix" ext=".nix" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+{
+</header>
+    <footer>}
+</footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>  {camel} = [ {a} {b} ];</form>
+    <form>  {camel} = value: builtins.lessThan value {a};</form>
+  </profile>
+  <profile label="Objective-C" ext=".m" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>static int {snake}(int n) {
+    return n &gt; {a} ? {a} : n;
+}</form>
+    <form>enum { {upper} = {b} };</form>
+    <form>struct {snake} { int offset; int values[{b}]; };</form>
+  </profile>
+  <profile label="Objective-C++" ext=".mm" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>struct {type} { int count = {a}; };</form>
+    <form>constexpr int {snake}(int value) { return value &lt; {b} ? 0 : value; }</form>
+  </profile>
+  <profile label="OCaml" ext=".ml" category="Functional &amp; scripting" json="false">
+    <header>(* Activity Lab generated this sample for a local simulation. *)
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>let {snake} value = min value {a}</form>
+    <form>type {snake} = { count : int; active : bool }</form>
+  </profile>
+  <profile label="Octave" ext=".m" category="Science &amp; data" json="false">
+    <header>% Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake} = sum([{a}, {b}]);</form>
+    <form>{snake} = @(value) min(value, {a});</form>
+  </profile>
+  <profile label="Odin" ext=".odin" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake} :: proc(value: int) -&gt; int { return min(value, {a}) }</form>
+    <form>{type} :: struct { count: int, active: bool }</form>
+  </profile>
+  <profile label="OpenAPI (YAML)" ext=".yaml" category="Docs &amp; config" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+openapi: 3.0.3
+info: {title: Samples, version: &quot;1&quot;}
+paths:
+</header>
+    <footer></footer>
+    <stem>pipeline_config</stem>
+    <stem>environment_config</stem>
+    <stem>deployment_rules</stem>
+    <stem>projects</stem>
+    <form>  /{kebab}: {get: {responses: {&quot;200&quot;: {description: {title}}}}}</form>
+    <form>  /{kebab}:
+    get:
+      responses:
+        &quot;200&quot;:
+          description: {title}</form>
+    <form>  /{kebab}:
+    head:
+      responses:
+        &quot;204&quot;:
+          description: No content</form>
+  </profile>
+  <profile label="Pascal" ext=".pas" category="Legacy &amp; enterprise" json="false">
+    <header>{ Activity Lab generated this sample for a local simulation. }
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>const {type} = {a};</form>
+    <form>function {type}(Value: Integer): Integer;
+begin
+  {type} := Value + {b};
+end;</form>
+  </profile>
+  <profile label="Patch" ext=".patch" category="Docs &amp; config" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>--- /dev/null
++++ b/{snake}
+@@ -0,0 +1 @@
++limit = {a}</form>
+    <form>Binary files a/{snake} and b/{snake} differ</form>
+    <form>--- a/{snake}
++++ b/{snake}
+@@ -1 +1 @@
+-limit = {b}
++limit = {a}</form>
+    <form>--- a/{snake}
++++ b/{snake}
+@@ -1 +1 @@
+-active = 0
++active = 1</form>
+  </profile>
+  <profile label="Perl" ext=".pl" category="Functional &amp; scripting" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>my @{snake} = ({a}, {b});</form>
+    <form>sub {snake} { my ($value) = @_; return $value &lt; {a} ? $value : {a}; }</form>
+  </profile>
+  <profile label="PHP" ext=".php" category="Backend &amp; full-stack" json="false">
+    <header>&lt;?php /* Activity Lab generated this sample for a local simulation. */ ?&gt;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>&lt;?php function {camel}(int $value): int { return min($value, {a}); } ?&gt;</form>
+    <form>&lt;?php ${camel} = array_sum([{a}, {b}]); ?&gt;</form>
+  </profile>
+  <profile label="PL/SQL" ext=".pls" category="Data &amp; database" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>database_schema</stem>
+    <stem>query_report</stem>
+    <stem>customer_metrics</stem>
+    <stem>warehouse_models</stem>
+    <stem>data_audit</stem>
+    <stem>projects</stem>
+    <form>-- {title} has a limit of {a}.</form>
+    <form>DECLARE {snake} NUMBER := {a}; BEGIN NULL; END;
+/</form>
+    <form>BEGIN IF {a} &gt; {b} THEN NULL; END IF; END;
+/</form>
+  </profile>
+  <profile label="PostgreSQL (SQL)" ext=".psql" category="Data &amp; database" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>database_schema</stem>
+    <stem>query_report</stem>
+    <stem>customer_metrics</stem>
+    <stem>warehouse_models</stem>
+    <stem>data_audit</stem>
+    <stem>projects</stem>
+    <form>SELECT {a} AS {snake};</form>
+    <form>SELECT CASE WHEN {b} &lt; {a} THEN {b} ELSE {a} END AS {snake};</form>
+    <form>SELECT SUM(amount) AS {snake} FROM (SELECT {a} AS amount UNION ALL SELECT {b}) samples;</form>
+  </profile>
+  <profile label="PowerShell" ext=".ps1" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>system_check</stem>
+    <stem>automation</stem>
+    <stem>debugging</stem>
+    <stem>scripts</stem>
+    <stem>projects</stem>
+    <form>${camel} = @({a}, {b}) | Where-Object { $_ -gt 0 }</form>
+    <form>function Get-{type} { param([int]$Value) [Math]::Min($Value, {a}) }</form>
+  </profile>
+  <profile label="Prisma Schema" ext=".prisma" category="Data &amp; database" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>// {title} uses a limit of {a}.</form>
+    <form>model {type} {
+  id Int @id
+  count Int @default({a})
+}</form>
+    <form>enum {type} {
+  READY
+  WAITING
+}</form>
+  </profile>
+  <profile label="Prolog" ext=".pl" category="Functional &amp; scripting" json="false">
+    <header>% Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake}(Value, Result) :- Result is min(Value, {a}).</form>
+    <form>{snake}([{a}, {b}]).</form>
+  </profile>
+  <profile label="Protocol Buffers" ext=".proto" category="Docs &amp; config" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+syntax = &quot;proto3&quot;;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>message {type} { uint32 count = 1; bool active = 2; }</form>
+    <form>enum {type} { {upper}_UNSPECIFIED = 0; {upper}_READY = 1; }</form>
+  </profile>
+  <profile label="Pug" ext=".pug" category="Web &amp; frontend" json="false">
+    <header>//- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>section.{kebab}
+  h2 {title}</form>
+    <form>output(data-limit=&quot;{a}&quot;) {b}</form>
+  </profile>
+  <profile label="PureScript" ext=".purs" category="Web &amp; frontend" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{camel} value = min value {a}</form>
+    <form>{camel} = [ {a}, {b} ]</form>
+  </profile>
+  <profile label="Python" ext=".py" category="Backend &amp; full-stack" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>data_pipeline</stem>
+    <stem>model_training</stem>
+    <stem>debugging</stem>
+    <stem>feature_engineering</stem>
+    <stem>test_suite</stem>
+    <stem>service_core</stem>
+    <stem>analytics</stem>
+    <stem>projects</stem>
+    <form>{snake} = [i * {a} for i in range({b})]</form>
+    <form>def {snake}(value):
+    return min(value, {a})</form>
+    <form>class {type}:
+    limit = {a}</form>
+    <form>for item in range({b}):
+    if item % 2:
+        {snake} = item</form>
+  </profile>
+  <profile label="QML" ext=".qml" category="Mobile &amp; apps" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+import QtQuick 2.15
+Item {
+</header>
+    <footer>}
+</footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>    property int {camel}: {a}</form>
+    <form>    function {camel}(value) { return Math.min(value, {b}) }</form>
+  </profile>
+  <profile label="R" ext=".r" category="Science &amp; data" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>statistical_report</stem>
+    <stem>exploratory_analysis</stem>
+    <stem>data_cleaning</stem>
+    <stem>projects</stem>
+    <form>{snake} &lt;- function(value) min(value, {a})</form>
+    <form>{snake} &lt;- seq_len({b}) * {a}</form>
+  </profile>
+  <profile label="Racket" ext=".rkt" category="Functional &amp; scripting" json="false">
+    <header>#lang racket
+; Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>(define ({kebab} value) (min value {a}))</form>
+    <form>(define {kebab} (list {a} {b}))</form>
+  </profile>
+  <profile label="Reason" ext=".re" category="Web &amp; frontend" json="false">
+    <header>/* Activity Lab generated this sample for a local simulation. */
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>let {camel} = value =&gt; min(value, {a});</form>
+    <form>type {camel} = {count: int, active: bool};</form>
+  </profile>
+  <profile label="Regular Expression" ext=".regex" category="Docs &amp; config" json="false">
+    <header>(?:ActivityLabSimulation)
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>^{kebab}_[0-9]+$</form>
+    <form>^(?:{snake}|sample)_[a-z]{{b}}$</form>
+  </profile>
+  <profile label="ReScript" ext=".res" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>let {camel} = value =&gt; Int.min(value, {a})</form>
+    <form>type {camel} = {count: int, active: bool}</form>
+  </profile>
+  <profile label="reStructuredText" ext=".rst" category="Docs &amp; config" json="false">
+    <header>.. Activity Lab generated this sample for a local simulation.
+
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>* Use ``{snake}`` for values below {a}.</form>
+    <form>.. rubric:: {title}
+</form>
+    <form>Use ``{snake}`` for samples below {a}.
+</form>
+  </profile>
+  <profile label="Ruby" ext=".rb" category="Backend &amp; full-stack" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake} = [{a}, {b}].select(&amp;:positive?)</form>
+    <form>def {snake}(value)
+  [value, {a}].min
+end</form>
+  </profile>
+  <profile label="Rust" ext=".rs" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>service_core</stem>
+    <stem>memory_safety</stem>
+    <stem>compiler_notes</stem>
+    <stem>projects</stem>
+    <form>fn {snake}(value: usize) -&gt; usize { value.min({a}) }</form>
+    <form>struct {type} { count: usize, enabled: bool }</form>
+    <form>const {upper}: [u8; 2] = [{a}, {b}];</form>
+  </profile>
+  <profile label="SAS" ext=".sas" category="Science &amp; data" json="false">
+    <header>* Activity Lab generated this sample for a local simulation.;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>%let {snake} = {a};</form>
+    <form>data {snake};
+  do value = 1 to {b}; output; end;
+run;</form>
+  </profile>
+  <profile label="Sass" ext=".sass" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>.{kebab}
+  padding: {b}px</form>
+    <form>${kebab}: {a}px</form>
+  </profile>
+  <profile label="Scala" ext=".scala" category="Backend &amp; full-stack" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>object {type} { val limit = {a} }</form>
+    <form>case class {type}(count: Int = {b})</form>
+  </profile>
+  <profile label="Scheme" ext=".scm" category="Functional &amp; scripting" json="false">
+    <header>; Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>(define ({kebab} value) (min value {a}))</form>
+    <form>(define {kebab} (vector {a} {b}))</form>
+  </profile>
+  <profile label="SCSS" ext=".scss" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>.{kebab} { padding: {b}px; }</form>
+    <form>.{kebab} {
+  display: grid;
+  gap: {b}px;
+}</form>
+  </profile>
+  <profile label="ShaderLab" ext=".shader" category="Gaming &amp; creative" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>Shader &quot;Samples/{type}&quot; { SubShader { Pass { Color (1, 0, 0, 1) } } }</form>
+    <form>Shader &quot;Samples/{type}&quot; { Properties { _Limit (&quot;Limit&quot;, Float) = {a} } SubShader { Pass {} } }</form>
+  </profile>
+  <profile label="Smalltalk" ext=".st" category="Functional &amp; scripting" json="false">
+    <header>&quot;Activity Lab generated this sample for a local simulation.&quot;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>Smalltalk at: #{type} put: ({a} max: {b}).</form>
+    <form>#({a} {b}) collect: [:value | value + {a}].</form>
+  </profile>
+  <profile label="Solidity" ext=".sol" category="Blockchain &amp; web3" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>contract {type} { uint256 public constant LIMIT = {a}; }</form>
+    <form>library {type} { function cap(uint256 x) internal pure returns (uint256) { return x &lt; {a} ? x : {a}; } }</form>
+  </profile>
+  <profile label="SPARQL" ext=".rq" category="Data &amp; database" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>SELECT (SUM(?value) AS ?{snake}) WHERE { VALUES ?value { {a} {b} } }</form>
+    <form>ASK WHERE { VALUES ?{snake} { {a} } FILTER (?{snake} &gt; {b}) }</form>
+  </profile>
+  <profile label="SQL" ext=".sql" category="Data &amp; database" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>database_schema</stem>
+    <stem>query_report</stem>
+    <stem>customer_metrics</stem>
+    <stem>warehouse_models</stem>
+    <stem>data_audit</stem>
+    <stem>projects</stem>
+    <form>SELECT {a} AS {snake};</form>
+    <form>SELECT CASE WHEN {b} &lt; {a} THEN {b} ELSE {a} END AS {snake};</form>
+    <form>SELECT SUM(amount) AS {snake} FROM (SELECT {a} AS amount UNION ALL SELECT {b}) samples;</form>
+  </profile>
+  <profile label="SQLite (SQL)" ext=".sql" category="Data &amp; database" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>database_schema</stem>
+    <stem>query_report</stem>
+    <stem>customer_metrics</stem>
+    <stem>warehouse_models</stem>
+    <stem>data_audit</stem>
+    <stem>projects</stem>
+    <form>SELECT {a} AS {snake};</form>
+    <form>SELECT CASE WHEN {b} &lt; {a} THEN {b} ELSE {a} END AS {snake};</form>
+    <form>SELECT SUM(amount) AS {snake} FROM (SELECT {a} AS amount UNION ALL SELECT {b}) samples;</form>
+  </profile>
+  <profile label="Stata" ext=".do" category="Science &amp; data" json="false">
+    <header>* Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>local {snake} = min({a}, {b})</form>
+    <form>scalar {snake} = {a} + {b}</form>
+  </profile>
+  <profile label="Svelte" ext=".svelte" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{#each [{a}, {b}] as value}&lt;output&gt;{value}&lt;/output&gt;{/each}</form>
+    <form>&lt;section class=&quot;{kebab}&quot;&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;/section&gt;</form>
+  </profile>
+  <profile label="Swift" ext=".swift" category="Mobile &amp; apps" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>func {camel}(_ value: Int) -&gt; Int { min(value, {a}) }</form>
+    <form>struct {type} { let count = {b} }</form>
+  </profile>
+  <profile label="SystemVerilog" ext=".sv" category="Hardware &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>module {snake}(input logic a, output logic y); assign y = !a; endmodule</form>
+    <form>package {snake}; parameter int LIMIT = {a}; endpackage</form>
+  </profile>
+  <profile label="T-SQL" ext=".tsql" category="Data &amp; database" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>database_schema</stem>
+    <stem>query_report</stem>
+    <stem>customer_metrics</stem>
+    <stem>warehouse_models</stem>
+    <stem>data_audit</stem>
+    <stem>projects</stem>
+    <form>SELECT {a} AS {snake};</form>
+    <form>SELECT CASE WHEN {b} &lt; {a} THEN {b} ELSE {a} END AS {snake};</form>
+    <form>SELECT SUM(amount) AS {snake} FROM (SELECT {a} AS amount UNION ALL SELECT {b}) samples;</form>
+  </profile>
+  <profile label="Tcl" ext=".tcl" category="Functional &amp; scripting" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>set {snake} [list {a} {b}]</form>
+    <form>proc {snake} {value} { expr {min($value, {a})} }</form>
+  </profile>
+  <profile label="Thrift" ext=".thrift" category="Docs &amp; config" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>struct {type} { 1: i32 count, 2: bool active }</form>
+    <form>const i32 {upper} = {a}</form>
+  </profile>
+  <profile label="TOML" ext=".toml" category="Docs &amp; config" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{snake} = [{a}, {b}]</form>
+    <form>{snake} = { limit = {a}, enabled = true }</form>
+  </profile>
+  <profile label="Twig" ext=".twig" category="Web &amp; frontend" json="false">
+    <header>{# Activity Lab generated this sample for a local simulation. #}
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{% set {snake} = [{a}, {b}] %}</form>
+    <form>{% for value in 1..{b} %}&lt;output&gt;{{ value }}&lt;/output&gt;{% endfor %}</form>
+  </profile>
+  <profile label="TypeScript" ext=".ts" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>api_routes</stem>
+    <stem>app_config</stem>
+    <stem>service_layer</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <form>const {camel}: number[] = [{a}, {b}];</form>
+    <form>function {camel}(value: number): number {
+  return Math.min(value, {a});
+}</form>
+    <form>interface {type} {
+  count: number;
+  active?: boolean;
+}</form>
+  </profile>
+  <profile label="TypeScript (React TSX)" ext=".tsx" category="Web &amp; frontend" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>dashboard_view</stem>
+    <stem>component_library</stem>
+    <stem>app_layout</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <form>function {type}({ count }: { count: number }) {
+  return &lt;output&gt;{count}&lt;/output&gt;;
+}</form>
+    <form>const {camel} = (value: number) =&gt; &lt;span&gt;{value + {a}}&lt;/span&gt;;</form>
+  </profile>
+  <profile label="V" ext=".v" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>const {snake} = {a}</form>
+    <form>fn {snake}(value int) int {
+	return if value &gt; {a} { {a} } else { value }
+}</form>
+    <form>struct {type} {
+	count int
+}</form>
+  </profile>
+  <profile label="Vagrantfile (Ruby)" ext=".rb" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+Vagrant.configure(&quot;2&quot;) do |config|
+</header>
+    <footer>end
+</footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>  config.vm.define &quot;{kebab}&quot;</form>
+    <form>  config.vm.define &quot;{kebab}&quot; do |node|
+    node.vm.hostname = &quot;{kebab}&quot;
+  end</form>
+    <form>  config.vm.define &quot;{kebab}&quot; do |node|
+    node.vm.box = &quot;generic/debian12&quot;
+  end</form>
+  </profile>
+  <profile label="VBA" ext=".bas" category="Legacy &amp; enterprise" json="false">
+    <header>' Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>Function {type}(ByVal value As Integer) As Integer
+    {type} = value + {a}
+End Function</form>
+    <form>Const {type} As Integer = {b}</form>
+  </profile>
+  <profile label="Verilog" ext=".v" category="Hardware &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>module {snake}(input wire a, output wire y); assign y = ~a; endmodule</form>
+    <form>module {snake}; localparam LIMIT = {a}; endmodule</form>
+  </profile>
+  <profile label="VHDL" ext=".vhd" category="Hardware &amp; low-level" json="false">
+    <header>-- Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>package {snake} is constant limit_value : integer := {a}; end package;</form>
+    <form>entity {snake} is port (sample : in bit); end entity;</form>
+  </profile>
+  <profile label="Visual Basic" ext=".vb" category="Legacy &amp; enterprise" json="false">
+    <header>' Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>Function {type}(ByVal value As Integer) As Integer
+    {type} = value + {a}
+End Function</form>
+    <form>Const {type} As Integer = {b}</form>
+  </profile>
+  <profile label="Vue" ext=".vue" category="Web &amp; frontend" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+&lt;template&gt;
+  &lt;main&gt;
+</header>
+    <footer>  &lt;/main&gt;
+&lt;/template&gt;
+</footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>    &lt;section class=&quot;{kebab}&quot;&gt;&lt;h2&gt;{title}&lt;/h2&gt;&lt;/section&gt;</form>
+    <form>    &lt;output :data-limit=&quot;{a}&quot;&gt;{{ {a} + {b} }}&lt;/output&gt;</form>
+  </profile>
+  <profile label="Vyper" ext=".vy" category="Blockchain &amp; web3" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>{upper}: constant(uint256) = {a}</form>
+    <form>@internal
+@pure
+def {snake}(value: uint256) -&gt; uint256:
+    return min(value, {b})</form>
+  </profile>
+  <profile label="WebAssembly (WAT)" ext=".wat" category="Systems &amp; low-level" json="false">
+    <header>;; Activity Lab generated this sample for a local simulation.
+(module
+</header>
+    <footer>)
+</footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>  (func ${snake} (result i32) (i32.const {a}))</form>
+    <form>  (global ${snake} i32 (i32.add (i32.const {a}) (i32.const {b})))</form>
+  </profile>
+  <profile label="WGSL" ext=".wgsl" category="Gaming &amp; creative" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>fn {snake}(value: u32) -&gt; u32 { return min(value, {a}u); }</form>
+    <form>const {upper}: u32 = {b}u;</form>
+  </profile>
+  <profile label="Whitespace" ext=".ws" category="Esoteric" json="false">
+    <header>ActivityLabSimulation</header>
+    <footer>
+
+
+</footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>  {bits}
+ 
+
+</form>
+    <form>  {bits}
+  {bits}
+	    
+
+</form>
+  </profile>
+  <profile label="XML" ext=".xml" category="Docs &amp; config" json="false">
+    <header>&lt;!-- Activity Lab generated this sample for a local simulation. --&gt;
+&lt;samples&gt;
+</header>
+    <footer>&lt;/samples&gt;
+</footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>  &lt;sample id=&quot;{kebab}&quot; limit=&quot;{a}&quot;/&gt;</form>
+    <form>  &lt;range name=&quot;{snake}&quot;&gt;&lt;min&gt;{b}&lt;/min&gt;&lt;max&gt;{a}&lt;/max&gt;&lt;/range&gt;</form>
+  </profile>
+  <profile label="YAML" ext=".yaml" category="Docs &amp; config" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>pipeline_config</stem>
+    <stem>environment_config</stem>
+    <stem>deployment_rules</stem>
+    <stem>projects</stem>
+    <form>{snake}: [{a}, {b}]</form>
+    <form>{snake}:
+  limit: {a}
+  enabled: true</form>
+  </profile>
+  <profile label="Zig" ext=".zig" category="Systems &amp; low-level" json="false">
+    <header>// Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>demo</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <stem>things</stem>
+    <stem>experiment</stem>
+    <stem>workflow</stem>
+    <stem>prototype</stem>
+    <stem>module</stem>
+    <stem>utils</stem>
+    <stem>research</stem>
+    <stem>notes</stem>
+    <form>const {snake}: u32 = {a};</form>
+    <form>fn {camel}(value: u32) u32 { return @min(value, {b}); }</form>
+  </profile>
+  <profile label="Zsh" ext=".zsh" category="Shell &amp; DevOps" json="false">
+    <header># Activity Lab generated this sample for a local simulation.
+</header>
+    <footer></footer>
+    <stem>deploy_script</stem>
+    <stem>log_analysis</stem>
+    <stem>bootstrap</stem>
+    <stem>server_check</stem>
+    <stem>debugging</stem>
+    <stem>projects</stem>
+    <form>{snake}=$(( {a} + {b} ))</form>
+    <form>{snake}() {
+  printf '%s\n' &quot;${1:-{a}}&quot;
+}</form>
+    <form>for {snake} in {a} {b}; do printf '%s\n' &quot;${snake}&quot;; done</form>
+  </profile>
+  <mode title="Full Stack Developer" icon="layers" category="Application development" summary="Build a web interface and the services that support it.">
+    <member>HTML</member>
+    <member>CSS</member>
+    <member>JavaScript (React JSX)</member>
+    <member>TypeScript (React TSX)</member>
+    <member>Python</member>
+    <member>SQL</member>
+    <member>Dockerfile</member>
+    <member>YAML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Frontend Engineer" icon="browser" category="Application development" summary="Build accessible interfaces with reusable components.">
+    <member>HTML</member>
+    <member>CSS</member>
+    <member>SCSS</member>
+    <member>TypeScript</member>
+    <member>TypeScript (React TSX)</member>
+    <member>Vue</member>
+    <member>Svelte</member>
+    <member>JSON</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Backend Engineer" icon="server" category="Application development" summary="Implement service logic and model the data behind an API.">
+    <member>Python</member>
+    <member>Go</member>
+    <member>Java</member>
+    <member>TypeScript</member>
+    <member>PostgreSQL (SQL)</member>
+    <member>GraphQL</member>
+    <member>Dockerfile</member>
+    <member>YAML</member>
+  </mode>
+  <mode title="API Developer" icon="plug" category="Application development" summary="Define API contracts and test endpoint responses.">
+    <member>TypeScript</member>
+    <member>Python</member>
+    <member>Go</member>
+    <member>OpenAPI (YAML)</member>
+    <member>GraphQL</member>
+    <member>JSON</member>
+    <member>SQL</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Mobile Developer" icon="device-mobile" category="Application development" summary="Build native and cross-platform mobile screens.">
+    <member>Kotlin</member>
+    <member>Swift</member>
+    <member>Flutter (Dart)</member>
+    <member>JSON</member>
+    <member>XML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Desktop Application Developer" icon="device-desktop" category="Application development" summary="Connect desktop interfaces to local services.">
+    <member>C#</member>
+    <member>C++</member>
+    <member>Rust</member>
+    <member>TypeScript</member>
+    <member>Python</member>
+    <member>JSON</member>
+    <member>XML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Game Developer" icon="play" category="Application development" summary="Script gameplay and write rendering effects.">
+    <member>C#</member>
+    <member>C++</member>
+    <member>GDScript</member>
+    <member>Lua</member>
+    <member>GLSL</member>
+    <member>JSON</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Software QA Engineer" icon="bug" category="Application development" summary="Automate regression tests and document failures.">
+    <member>Python</member>
+    <member>JavaScript</member>
+    <member>TypeScript</member>
+    <member>Java</member>
+    <member>JSON</member>
+    <member>YAML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Data Analyst" icon="graph" category="Data and AI" summary="Query datasets and turn the results into reports.">
+    <member>Python</member>
+    <member>SQL</member>
+    <member>R</member>
+    <member>CSV</member>
+    <member>JSON</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Data Scientist" icon="graph-scatter" category="Data and AI" summary="Explore datasets and compare statistical models.">
+    <member>Python</member>
+    <member>R</member>
+    <member>Julia</member>
+    <member>SQL</member>
+    <member>CSV</member>
+    <member>YAML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Data Engineer" icon="database" category="Data and AI" summary="Move source data into a warehouse and schedule transformations.">
+    <member>Python</member>
+    <member>SQL</member>
+    <member>Scala</member>
+    <member>Bash</member>
+    <member>YAML</member>
+    <member>JSON</member>
+    <member>Dockerfile</member>
+  </mode>
+  <mode title="Analytics Engineer" icon="table" category="Data and AI" summary="Model warehouse data for reporting.">
+    <member>SQL</member>
+    <member>Python</member>
+    <member>Jinja</member>
+    <member>YAML</member>
+    <member>CSV</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="AI Engineer" icon="hubot" category="Data and AI" summary="Connect models to application code and services.">
+    <member>Python</member>
+    <member>TypeScript</member>
+    <member>JSON</member>
+    <member>YAML</member>
+    <member>SQL</member>
+    <member>Dockerfile</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Machine Learning Engineer" icon="symbol-function" category="Data and AI" summary="Train models and measure their performance.">
+    <member>Python</member>
+    <member>C++</member>
+    <member>SQL</member>
+    <member>YAML</member>
+    <member>Bash</member>
+    <member>Dockerfile</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="MLOps Engineer" icon="server-process" category="Data and AI" summary="Package trained models and monitor deployments.">
+    <member>Python</member>
+    <member>Bash</member>
+    <member>Dockerfile</member>
+    <member>YAML</member>
+    <member>HCL / Terraform</member>
+    <member>SQL</member>
+    <member>JSON</member>
+  </mode>
+  <mode title="Natural Language Processing Engineer" icon="symbol-string" category="Data and AI" summary="Prepare text corpora and evaluate language models.">
+    <member>Python</member>
+    <member>JSON</member>
+    <member>CSV</member>
+    <member>SQL</member>
+    <member>YAML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Computer Vision Engineer" icon="eye" category="Data and AI" summary="Process image data and evaluate vision models.">
+    <member>Python</member>
+    <member>C++</member>
+    <member>JSON</member>
+    <member>YAML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Cloud Engineer" icon="cloud" category="Infrastructure and security" summary="Define cloud resources and configure services.">
+    <member>HCL / Terraform</member>
+    <member>YAML</member>
+    <member>Bash</member>
+    <member>Python</member>
+    <member>Dockerfile</member>
+    <member>JSON</member>
+    <member>PowerShell</member>
+  </mode>
+  <mode title="DevOps Engineer" icon="git-branch" category="Infrastructure and security" summary="Automate builds and deployments.">
+    <member>Bash</member>
+    <member>Python</member>
+    <member>Go</member>
+    <member>Dockerfile</member>
+    <member>YAML</member>
+    <member>HCL / Terraform</member>
+    <member>Makefile</member>
+  </mode>
+  <mode title="Site Reliability Engineer" icon="pulse" category="Infrastructure and security" summary="Measure service reliability and automate recovery tasks.">
+    <member>Go</member>
+    <member>Python</member>
+    <member>Bash</member>
+    <member>YAML</member>
+    <member>HCL / Terraform</member>
+    <member>SQL</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Cyber Security Analyst" icon="shield" category="Infrastructure and security" summary="Review event logs and document security incidents.">
+    <member>Python</member>
+    <member>Bash</member>
+    <member>PowerShell</member>
+    <member>YAML</member>
+    <member>JSON</member>
+    <member>SQL</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Security Engineer" icon="lock" category="Infrastructure and security" summary="Build defensive tools and maintain security controls.">
+    <member>Python</member>
+    <member>Go</member>
+    <member>Rust</member>
+    <member>Bash</member>
+    <member>YAML</member>
+    <member>HCL / Terraform</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="DevSecOps Engineer" icon="workspace-trusted" category="Infrastructure and security" summary="Add security checks to build and release pipelines.">
+    <member>Python</member>
+    <member>Bash</member>
+    <member>YAML</member>
+    <member>Dockerfile</member>
+    <member>HCL / Terraform</member>
+    <member>JSON</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Digital Forensics Researcher" icon="inspect" category="Infrastructure and security" summary="Examine digital artifacts and document findings.">
+    <member>Python</member>
+    <member>PowerShell</member>
+    <member>Bash</member>
+    <member>JSON</member>
+    <member>CSV</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Network Automation Engineer" icon="radio-tower" category="Infrastructure and security" summary="Automate network configuration and inventory.">
+    <member>Python</member>
+    <member>Go</member>
+    <member>Bash</member>
+    <member>YAML</member>
+    <member>JSON</member>
+    <member>PowerShell</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Systems Programmer" icon="terminal" category="Systems and research" summary="Work with memory layouts and low-level system interfaces.">
+    <member>Assembly (x86/NASM)</member>
+    <member>C</member>
+    <member>C++</member>
+    <member>Rust</member>
+    <member>Zig</member>
+    <member>CMake</member>
+    <member>Makefile</member>
+  </mode>
+  <mode title="Embedded Systems Engineer" icon="circuit-board" category="Systems and research" summary="Write firmware and implement device protocols.">
+    <member>C</member>
+    <member>C++</member>
+    <member>Rust</member>
+    <member>Assembly (GNU/GAS)</member>
+    <member>CMake</member>
+    <member>Makefile</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Robotics Developer" icon="settings-gear" category="Systems and research" summary="Connect control algorithms to sensors and actuators.">
+    <member>Python</member>
+    <member>C++</member>
+    <member>CMake</member>
+    <member>YAML</member>
+    <member>XML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Blockchain Developer" icon="link" category="Systems and research" summary="Write smart contracts and connect client applications.">
+    <member>Solidity</member>
+    <member>Rust</member>
+    <member>TypeScript</member>
+    <member>JavaScript</member>
+    <member>JSON</member>
+    <member>YAML</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Database Engineer" icon="database" category="Systems and research" summary="Design database schemas and tune queries.">
+    <member>SQL</member>
+    <member>PostgreSQL (SQL)</member>
+    <member>MySQL (SQL)</member>
+    <member>SQLite (SQL)</member>
+    <member>PL/SQL</member>
+    <member>T-SQL</member>
+    <member>Python</member>
+  </mode>
+  <mode title="Scientific Computing Researcher" icon="beaker" category="Systems and research" summary="Implement numerical methods and reproduce experiments.">
+    <member>Python</member>
+    <member>R</member>
+    <member>Julia</member>
+    <member>MATLAB</member>
+    <member>Fortran</member>
+    <member>LaTeX</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Technical Writer" icon="book" category="Systems and research" summary="Write API references and maintain technical guides.">
+    <member>Markdown</member>
+    <member>MDX</member>
+    <member>reStructuredText</member>
+    <member>AsciiDoc</member>
+    <member>OpenAPI (YAML)</member>
+    <member>JSON</member>
+    <member>HTML</member>
+  </mode>
+  <mode title="Accessibility Engineer" icon="keyboard" category="Application development" summary="Build keyboard interactions and accessible interfaces.">
+    <member>HTML</member>
+    <member>CSS</member>
+    <member>TypeScript</member>
+    <member>JavaScript (React JSX)</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Developer Tools Engineer" icon="tools" category="Application development" summary="Build editor tools and test command line workflows.">
+    <member>TypeScript</member>
+    <member>Rust</member>
+    <member>Go</member>
+    <member>JSON</member>
+    <member>Markdown</member>
+  </mode>
+  <mode title="Compiler Engineer" icon="symbol-operator" category="Systems and research" summary="Work on parsers, code generation and compiler tests.">
+    <member>C++</member>
+    <member>Rust</member>
+    <member>Assembly (GNU/GAS)</member>
+    <member>CMake</member>
+    <member>Python</member>
+  </mode>
+  <mode title="Graphics Engineer" icon="symbol-color" category="Systems and research" summary="Write shaders and prepare rendering tests.">
+    <member>C++</member>
+    <member>GLSL</member>
+    <member>HLSL</member>
+    <member>WGSL</member>
+    <member>CMake</member>
+  </mode>
+  <mode title="FPGA Engineer" icon="circuit-board" category="Systems and research" summary="Describe digital circuits and automate simulation builds.">
+    <member>SystemVerilog</member>
+    <member>VHDL</member>
+    <member>Verilog</member>
+    <member>Tcl</member>
+    <member>Makefile</member>
+  </mode>
+  <mode title="Audio Software Engineer" icon="unmute" category="Systems and research" summary="Prototype audio filters and implement signal processing routines.">
+    <member>C++</member>
+    <member>C</member>
+    <member>MATLAB</member>
+    <member>Python</member>
+    <member>CMake</member>
+  </mode>
+  <mode title="Geospatial Developer" icon="globe" category="Data and AI" summary="Process map layers and query geographic datasets.">
+    <member>Python</member>
+    <member>PostgreSQL (SQL)</member>
+    <member>R</member>
+    <member>JavaScript</member>
+    <member>JSON</member>
+  </mode>
+  <mode title="Statistical Programmer" icon="graph-line" category="Data and AI" summary="Prepare study tables and reproduce statistical analyses.">
+    <member>R</member>
+    <member>SAS</member>
+    <member>Stata</member>
+    <member>SQL</member>
+    <member>CSV</member>
+  </mode>
+  <mode title="Search Engineer" icon="search" category="Data and AI" summary="Build indexing jobs and evaluate query results.">
+    <member>Java</member>
+    <member>Python</member>
+    <member>SQL</member>
+    <member>JSON</member>
+    <member>YAML</member>
+  </mode>
+  <mode title="Release Engineer" icon="package" category="Infrastructure and security" summary="Package builds and automate release checks.">
+    <member>Bash</member>
+    <member>PowerShell</member>
+    <member>Makefile</member>
+    <member>YAML</member>
+    <member>Dockerfile</member>
+  </mode>
+  <mode title="Observability Engineer" icon="dashboard" category="Infrastructure and security" summary="Instrument services and query logs and metrics.">
+    <member>Go</member>
+    <member>Python</member>
+    <member>SQL</member>
+    <member>YAML</member>
+    <member>JSON</member>
+  </mode>
+  <mode title="Design Systems Engineer" icon="paintcan" category="Application development" summary="Maintain shared components, design tokens and usage examples.">
+    <member>TypeScript (React TSX)</member>
+    <member>CSS</member>
+    <member>SCSS</member>
+    <member>JSON</member>
+    <member>MDX</member>
+  </mode>
+</catalog>
