@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title description">
+  <title id="title">Activity Lab</title>
+  <desc id="description">A mint laboratory flask on a navy tile. A terminal prompt and an amber cursor sit inside the flask.</desc>
+  <defs>
+    <linearGradient id="tile" x2=".82" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#182D36"/>
+      <stop offset="1" stop-color="#0E1829"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#E1FFE1"/>
+      <stop offset="1" stop-color="#93E7BD"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="252" height="252" rx="53" fill="url(#tile)" stroke="#324749" stroke-width="3"/>
+  <path fill="url(#glass)" d="M99 34h58a8 8 0 0 1 0 16h-4v39l57 93c9 15-1 34-19 34H65c-18 0-28-19-19-34l57-93V50h-4a8 8 0 0 1 0-16Z"/>
+  <path fill="#1C514C" d="M117 50h22v43l24 39c-13 6-23 3-35-1-11-4-22-6-33-2l22-36Z"/>
+  <path fill="#101D2B" d="M89 139c14-9 25-5 37-1 14 5 29 9 44 1l28 46c4 7 0 15-8 15H66c-8 0-12-8-8-15Z"/>
+  <path d="m91 153 20 13-20 13" fill="none" stroke="#AAEEC8" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M127 179h27" fill="none" stroke="#FFB775" stroke-width="9" stroke-linecap="round"/>
+</svg>

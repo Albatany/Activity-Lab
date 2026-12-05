@@ -1,0 +1,62 @@
+{
+  "name": "activity-lab-arduino",
+  "displayName": "Activity Lab for Arduino IDE",
+  "description": "Run local typing demonstrations inside Arduino IDE 2. Choose a professional role or languages and save samples to the sketch or home folder.",
+  "version": "5.3.0",
+  "publisher": "localdev",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "synthetic",
+    "activity",
+    "editor",
+    "extension-testing",
+    "languages"
+  ],
+  "main": "./extension.js",
+  "activationEvents": [
+    "*",
+    "onCommand:activityLab.start",
+    "onCommand:activityLab.stop",
+    "onCommand:activityLab.status"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "activityLab.start",
+        "title": "Activity Lab: Start Session"
+      },
+      {
+        "command": "activityLab.stop",
+        "title": "Activity Lab: Stop Session"
+      },
+      {
+        "command": "activityLab.status",
+        "title": "Activity Lab: Show Status"
+      }
+    ]
+  },
+  "scripts": {
+    "check": "node scripts/check.js syntax",
+    "test": "node scripts/check.js test",
+    "build": "python scripts/build.py"
+  },
+  "author": {
+    "name": "Albatany"
+  },
+  "icon": "media/activity-lab.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Albatany/Activity-Lab.git"
+  },
+  "homepage": "https://github.com/Albatany/Activity-Lab",
+  "bugs": {
+    "url": "https://github.com/Albatany/Activity-Lab/issues"
+  }
+}

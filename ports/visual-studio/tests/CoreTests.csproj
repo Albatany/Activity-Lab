@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EnableDefaultItems>false</EnableDefaultItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Core/*.cs" />
+    <Compile Include="CoreTests.cs" />
+    <EmbeddedResource Include="../../intellij/resources/lab/activity/catalog.xml" LogicalName="ActivityLab.Core.catalog.xml" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+  <feature id="org.albatany.activitylab.eclipse.feature" version="5.3.0" url="features/org.albatany.activitylab.eclipse.feature_5.3.0.jar">
+    <category name="activitylab"/>
+  </feature>
+  <category-def name="activitylab" label="Activity Lab"/>
+</site>

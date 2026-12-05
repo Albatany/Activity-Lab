@@ -1,0 +1,5 @@
+6e56798a81ccc320c3db8611dcf1fd664884d353d602c050713fffaf150a3fc8  release/activity-lab-synthetic-5.3.0.vsix
+d489a02ce1d809957fafeebbb51c2df7460bffdefa907d5ad93538d02e184f5c  ports/dist/activity-lab-intellij-5.3.0.zip
+e7319c8c3792375a588cf37f62f0940499b60579db318581685ec5897321a8a0  ports/dist/activity-lab-arduino-5.3.0.vsix
+e87f8f35a7abf2d343096a81afbf1000958ed205cdf210c4a38e320673bc4c23  ports/dist/activity-lab-eclipse-5.3.0.zip
+474e966d80c5179ac5ff8d7e1a5894426441e76b4a0bbfc46380f69721e06587  ports/dist/activity-lab-visual-studio-5.3.0.vsix

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature id="org.albatany.activitylab.eclipse.feature" label="Activity Lab" version="5.3.0" provider-name="Albatany">
+  <description>Local editing sessions in Eclipse IDE for Java Developers.</description>
+  <license url="https://github.com/Albatany/Activity-Lab/blob/main/LICENSE">Activity Lab is distributed under the MIT License. The complete license is included in the plugin.</license>
+  <plugin id="org.albatany.activitylab.eclipse" download-size="0" install-size="0" version="5.3.0" unpack="false"/>
+</feature>

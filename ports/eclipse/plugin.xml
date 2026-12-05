@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+  <extension point="org.eclipse.ui.commands">
+    <category id="activitylab.category" name="Activity Lab"/>
+    <command categoryId="activitylab.category" id="activitylab.start" name="Start Session"/>
+    <command categoryId="activitylab.category" id="activitylab.stop" name="Stop Session"/>
+    <command categoryId="activitylab.category" id="activitylab.status" name="Show Status"/>
+  </extension>
+  <extension point="org.eclipse.ui.handlers">
+    <handler commandId="activitylab.start" class="lab.activity.eclipse.Commands"/>
+    <handler commandId="activitylab.stop" class="lab.activity.eclipse.Commands"/>
+    <handler commandId="activitylab.status" class="lab.activity.eclipse.Commands"/>
+  </extension>
+  <extension point="org.eclipse.ui.menus">
+    <menuContribution locationURI="menu:org.eclipse.ui.main.menu?after=additions">
+      <menu id="activitylab.menu" label="Activity Lab" icon="icons/activity-lab.png">
+        <command commandId="activitylab.start" style="push"/>
+        <command commandId="activitylab.stop" style="push"/>
+        <command commandId="activitylab.status" style="push"/>
+      </menu>
+    </menuContribution>
+    <menuContribution locationURI="toolbar:org.eclipse.ui.trim.status">
+      <toolbar id="activitylab.trim">
+        <control id="activitylab.widget" class="lab.activity.eclipse.StatusWidget"/>
+      </toolbar>
+    </menuContribution>
+  </extension>
+</plugin>

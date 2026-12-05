@@ -1,0 +1,48 @@
+name: Verify Activity Lab
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm run check
+      - run: npm test
+      - run: npm run build
+      - run: python -B tests/release_test.py
+
+  editor-host:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Set up the VS Code test launcher
+        run: npm install --prefix "$RUNNER_TEMP/activity-lab-host-runner" --no-audit --no-fund @vscode/test-electron@2.5.2
+      - name: Set up the screenshot utility
+        run: command -v import || (sudo apt-get update && sudo apt-get install -y imagemagick)
+      - name: Exercise commands in VS Code
+        run: |
+          xvfb-run -a --server-args="-screen 0 1440x900x24" env \
+            NODE_PATH="$RUNNER_TEMP/activity-lab-host-runner/node_modules" \
+            ACTIVITY_LAB_SCREENSHOT="$RUNNER_TEMP/activity-lab-start.png" \
+            node tests/host/run.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: activity-lab-vscode-screenshot
+          path: ${{ runner.temp }}/activity-lab-start.png
+          if-no-files-found: error

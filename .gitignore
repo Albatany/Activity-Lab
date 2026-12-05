@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode-test/
+coverage/
+*.zip
+*.vsix
+!release/*.vsix

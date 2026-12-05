@@ -1,0 +1,94 @@
+'use strict';
+
+const vscode = require('vscode');
+
+function difference(before, after) {
+  let start = 0;
+  while (start < before.length && start < after.length && before[start] === after[start]) start++;
+  // A VS Code position cannot point between the two characters of a CRLF.
+  if (start && before[start - 1] === '\r' && (before[start] === '\n' || after[start] === '\n')) start--;
+
+  let end = before.length;
+  let tail = after.length;
+  while (end > start && tail > start && before[end - 1] === after[tail - 1]) {
+    end--;
+    tail--;
+  }
+  if (before[end] === '\n' && (before[end - 1] === '\r' || after[tail - 1] === '\r')) {
+    end++;
+    tail++;
+  }
+  return { start, end, text: after.slice(start, tail) };
+}
+
+const externalEdit = () => new Error('The sample changed outside Activity Lab. Your changes have been kept.');
+
+async function editAndSave(session, editor, original, base, next, style, verifyFile) {
+  const doc = editor.document;
+  let version = doc.version;
+  let changed = false;
+  let saved = false;
+
+  async function replace(start, end, text, final = false) {
+    if (doc.version !== version) throw externalEdit();
+    if (start === end && !text) return;
+    const range = new vscode.Range(doc.positionAt(start), doc.positionAt(end));
+    const applied = await editor.edit(builder => builder.replace(range, text), {
+      undoStopBefore: !changed, undoStopAfter: final
+    });
+    if (!applied) throw new Error('VS Code could not apply the edit. The document may have changed.');
+    if (doc.version !== version + 1) throw externalEdit();
+    version = doc.version;
+    changed = true;
+  }
+
+  try {
+    if (!session.running) return false;
+    if (style === 'instant') {
+      const change = difference(original, next);
+      await replace(change.start, change.end, change.text, true);
+    } else {
+      const removal = difference(original, base);
+      await replace(removal.start, removal.end, removal.text);
+      const addition = difference(base, next);
+      let offset = addition.start;
+      let end = addition.end;
+      const parts = style === 'chunk' ? /(?:\r\n|[\s\S]){1,8}/gu : /\r\n|[\s\S]/gu;
+      for (const [part] of addition.text.matchAll(parts)) {
+        if (!session.running) return false;
+        const last = offset + part.length === addition.start + addition.text.length;
+        await replace(offset, end, part, last);
+        offset += part.length;
+        end = offset;
+        const cursor = doc.positionAt(offset);
+        editor.selection = new vscode.Selection(cursor, cursor);
+        if (part.includes('\n') || last) editor.revealRange(editor.selection);
+        if (!last) {
+          const delay = style === 'chunk' ? 60 : 16 + Math.floor(Math.random() * 30);
+          await new Promise(resolve => setTimeout(resolve, delay));
+        }
+      }
+    }
+    if (doc.version !== version || doc.getText() !== next) throw externalEdit();
+    if (!session.running) return false;
+    verifyFile?.();
+    if (!await doc.save()) throw new Error('VS Code could not save the sample.');
+    verifyFile?.(doc.getText());
+    // Format-on-save and other save participants may have changed the buffer.
+    if (doc.getText() !== next) throw externalEdit();
+    saved = true;
+    return true;
+  } finally {
+    // Undo only this incomplete edit, while it is still the latest change.
+    if (!saved && changed && doc.version === version) {
+      verifyFile?.();
+      const restore = difference(doc.getText(), original);
+      await replace(restore.start, restore.end, restore.text, true);
+      verifyFile?.();
+      if (!await doc.save()) throw new Error('VS Code could not save the restored sample.');
+      verifyFile?.(doc.getText());
+    }
+  }
+}
+
+module.exports = { editAndSave, externalEdit };
