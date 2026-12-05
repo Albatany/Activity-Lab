@@ -1,8 +1,0 @@
-__pycache__/
-*.pyc
-node_modules/
-!dist/
-!dist/*.zip
-!dist/*.vsix
-!arduino/release/
-!arduino/release/*.vsix
